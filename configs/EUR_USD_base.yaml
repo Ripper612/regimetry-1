@@ -26,4 +26,4 @@ output_name: EUR_USD_embeddings.npy
 
 # ✅ Report Settings
 report_format: ["matplotlib", "plotly"]
-report_palette: Set2
+report_palette: tab10

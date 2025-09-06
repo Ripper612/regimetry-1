@@ -1,0 +1,20 @@
+{
+  "mcp": {
+    "server": {
+      "name": "regimetry-jupyter-mcp",
+      "version": "1.0.0",
+      "description": "Jupyter MCP Server for regimetry financial analysis"
+    },
+    "jupyter": {
+      "runtime_url": "http://localhost:8889",
+      "document_url": "http://localhost:8889",
+      "notebook_path": "notebook/notebooks/01_ingest.ipynb"
+    },
+    "capabilities": {
+      "code_execution": true,
+      "notebook_manipulation": true,
+      "kernel_management": false,
+      "file_operations": true
+    }
+  }
+}

@@ -173,10 +173,51 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
-# artifacts directory
-artifacts
+# Project-Specific Ignores
+artifacts/
+catboost_info/
+notebook/notebooks/catboost_info/
 
-# personal configs
+# Personal/Private Configurations  
 configs/CAD_CHF*
-notebook/notebooks/catboost_info
-configs_tests
+configs/*_private*
+configs/*_local*
+configs_tests/
+
+# API Keys & Sensitive Data
+api_keys/
+private_data/
+trading_logs/
+*.key
+*.secret
+
+# Large Model Files (Git LFS recommended for these)
+*.model
+*.h5
+*.hdf5
+*.pickle
+*.joblib
+
+# Data Files (should use DVC or Git LFS)
+data/raw/
+data/external/
+*.csv.gz
+*.parquet
+*.feather
+
+# Temporary Analysis Files
+temp_analysis/
+scratch/
+*.tmp.*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Backup Files
+*.bak
+*.backup
+*.old

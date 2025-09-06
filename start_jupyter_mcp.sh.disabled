@@ -1,0 +1,33 @@
+#!/bin/bash
+
+# Jupyter MCP Server Startup Script for regimetry
+# This script demonstrates how to start the Jupyter MCP server
+
+echo "🚀 Starting Jupyter MCP Server for regimetry..."
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+# Activate the virtual environment
+source regimetry_env/Scripts/activate
+
+# Start Jupyter server in background
+echo "📔 Starting Jupyter server..."
+jupyter server --port=8888 --no-browser &
+JUPYTER_PID=$!
+
+# Wait for server to start
+sleep 3
+
+# Start MCP server
+echo "🔗 Starting Jupyter MCP server..."
+jupyter mcp-server start \
+  --transport=stdio \
+  --provider=jupyter \
+  --runtime-url=http://localhost:8888 \
+  --document-url=http://localhost:8888 \
+  --document-id=notebook/notebooks/01_ingest.ipynb \
+  --start-new-runtime=true
+
+# Cleanup
+kill $JUPYTER_PID 2>/dev/null
+
+echo "✅ Jupyter MCP Server session completed!"

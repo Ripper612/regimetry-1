@@ -1,0 +1,29 @@
+@echo off
+REM Jupyter MCP Server Startup Script for regimetry (Windows)
+REM This script demonstrates how to start the Jupyter MCP server
+
+echo 🚀 Starting Jupyter MCP Server for regimetry...
+echo ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+REM Activate the virtual environment
+call regimetry_env\Scripts\activate
+
+REM Start Jupyter server in background
+echo 📔 Starting Jupyter server...
+start /B jupyter server --port=8889 --no-browser
+
+REM Wait for server to start
+timeout /t 3 /nobreak > nul
+
+REM Start MCP server
+echo 🔗 Starting Jupyter MCP server...
+jupyter mcp-server start ^
+  --transport=stdio ^
+  --provider=jupyter ^
+  --runtime-url=http://localhost:8889 ^
+  --document-url=http://localhost:8889 ^
+  --document-id=notebook/notebooks/01_ingest.ipynb ^
+  --start-new-runtime=true
+
+echo ✅ Jupyter MCP Server session completed!
+pause

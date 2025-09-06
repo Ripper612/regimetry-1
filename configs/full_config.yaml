@@ -41,4 +41,4 @@ report_format: ["matplotlib", "plotly"]  # both
 # report_format: ["plotly"]              # only interactive
 # report_format: []      
 
-report_palette: Set2
+report_palette: tab10

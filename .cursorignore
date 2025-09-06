@@ -1,0 +1,78 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+regimetry_env/
+*_env/
+.Python
+
+# Python Cache & Compiled
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Distribution / Packaging
+*.egg-info/
+dist/
+build/
+sdist/
+wheels/
+*.egg
+
+# IDE Folders (but allow individual settings)
+.vscode/
+.idea/
+
+# Large Data Directories (exclude from indexing)
+data/raw/
+datasets/
+checkpoints/
+models/
+*.model
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pickle
+*.npy
+*.npz
+
+# Logs and Temporary Files
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Test Coverage
+coverage/
+htmlcov/
+.coverage
+*.cover
+
+# Documentation Build
+docs/_build/
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
+# Personal/Sensitive
+.env
+.env.local
+config.local.*
+private_data/
+api_keys/
+trading_logs/
+
+# Allow agents access to these (comments explain why)
+# artifacts/ - Allow Cursor agents to access analysis outputs
+# examples/ - Allow agents to reference sample data  
+# configs/ - Allow agents to read configuration files
+# notebook/ - Allow agents to read Jupyter notebooks
