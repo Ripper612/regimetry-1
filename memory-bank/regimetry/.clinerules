@@ -1,0 +1,202 @@
+# Regimetry Project Rules & Preferences
+
+## Core Development Principles
+
+### Architecture Guidelines
+
+- **Modular Design**: Use services/pipelines/utils structure
+- **Configuration-Driven**: All parameters via YAML configs
+- **Type Safety**: Full type hints with mypy compliance
+- **Clean Code**: Black formatting, Google docstrings
+
+### ML Engineering Standards
+
+- **Transformer First**: Prefer transformer embeddings over manual features
+- **Unsupervised Learning**: Focus on clustering-based approaches
+- **Evaluation Rigor**: Economic metrics + statistical validation
+- **Reproducibility**: Version control for models and experiments
+
+## Workflow Preferences
+
+### Development Process
+
+- **AST-GREP First**: Always search existing code before writing new
+- **Test-Driven**: Write tests alongside features
+- **Documentation**: Update docs with code changes
+- **Git Flow**: Feature branches, atomic commits
+
+### Tool Usage Patterns
+
+- **Poetry**: Always use for dependency management
+- **pytest**: For all testing needs
+- **Black/isort**: Automatic code formatting
+- **pre-commit**: Quality gates on commits
+- **MCP Tools**: Leverage full ecosystem (AST-GREP, Git-MCP, Memory Bank)
+
+## Project-Specific Decisions
+
+### Data Pipeline Choices
+
+- **Window Size**: Default 30 periods for EUR/USD analysis
+- **Clustering**: Spectral clustering primary, HDBSCAN secondary
+- **Embeddings**: FinBERT transformer for financial text
+- **Visualization**: UMAP > t-SNE for larger datasets
+
+### Quality Standards
+
+- **Test Coverage**: Minimum 80% target
+- **Performance**: <30 seconds for 1M data points
+- **Accuracy**: >85% regime detection
+- **Documentation**: Complete API coverage
+
+## Critical Implementation Paths
+
+### Core Components
+
+```
+src/regimetry/
+├── services/regime_detector.py     # Main detection logic
+├── pipelines/embedding_pipeline.py # Feature extraction
+├── pipelines/clustering_pipeline.py # Regime identification
+├── runtime/command_line.py         # CLI interface
+└── utils/evaluation.py            # Metrics and validation
+```
+
+### Configuration Structure
+
+```
+configs/
+├── full_config.yaml           # Complete pipeline config
+├── embedding_config.yaml      # Model settings
+├── cluster_config.yaml        # Clustering parameters
+└── ingest_config.yaml         # Data processing settings
+```
+
+### Output Organization
+
+```
+artifacts/
+├── reports/                   # Analysis results
+├── models/                    # Trained models
+├── embeddings/               # Feature representations
+└── visualizations/           # Charts and plots
+```
+
+## User Interaction Patterns
+
+### Preferred Communication
+
+- **Clear Instructions**: Specific, actionable requests
+- **Context Provided**: Include relevant files/background
+- **Iterative Feedback**: Review and refine outputs
+- **Documentation Focus**: Emphasis on maintainable code
+
+### Development Style
+
+- **Surgical Changes**: Prefer targeted edits over refactors
+- **Safety First**: Test before deploying changes
+- **Documentation**: Explain complex logic thoroughly
+- **Collaboration**: Consider multi-agent development context
+
+## Memory Bank Usage Guidelines
+
+### File Access Pattern
+
+1. **Always Read**: Check memory bank before major changes
+2. **Update Regularly**: Document decisions and learnings
+3. **Context Preservation**: Maintain project continuity
+4. **Pattern Recognition**: Identify and document recurring approaches
+
+### Prompt Usage Guidelines
+
+- **Use prompts directory** for standardized commands and workflows
+- **Update prompts** after major tasks or discoveries
+- **Reference prompts** in custom-instructions.md for new team members
+- **Version prompts** in versions.md for change tracking
+
+### Decision Documentation
+
+- **Architecture Choices**: Record rationale and alternatives
+- **Technical Decisions**: Document trade-offs and constraints
+- **Problem Solutions**: Note successful approaches
+- **Lessons Learned**: Capture insights for future reference
+
+## Quality Assurance Rules
+
+### Code Standards
+
+- **PEP 8**: Python style guide compliance
+- **Type Hints**: Full type annotation coverage
+- **Docstrings**: Google-style documentation
+- **Error Handling**: Comprehensive exception management
+
+### Testing Requirements
+
+- **Unit Tests**: All functions and methods
+- **Integration Tests**: Pipeline end-to-end validation
+- **Performance Tests**: Benchmarking and profiling
+- **Edge Cases**: Boundary condition testing
+
+## Performance Optimization Guidelines
+
+### Computational Efficiency
+
+- **Vectorization**: Prefer NumPy operations over loops
+- **Memory Management**: Efficient data structures
+- **GPU Utilization**: Leverage CUDA when available
+- **Caching**: Implement smart result caching
+
+### Scalability Considerations
+
+- **Batch Processing**: Handle large datasets efficiently
+- **Streaming**: Support real-time data processing
+- **Parallelization**: Multi-core and distributed processing
+- **Resource Monitoring**: Track memory and CPU usage
+
+## Integration & Deployment Rules
+
+### API Design
+
+- **RESTful**: Standard HTTP methods and status codes
+- **Versioning**: API version management
+- **Documentation**: OpenAPI/Swagger specifications
+- **Security**: Authentication and authorization
+
+### Production Readiness
+
+- **Monitoring**: Comprehensive logging and metrics
+- **Error Recovery**: Graceful failure handling
+- **Configuration**: Environment-specific settings
+- **Testing**: Staging environment validation
+
+## Research & Innovation Guidelines
+
+### ML Experimentation
+
+- **Reproducibility**: Version control for experiments
+- **Documentation**: Detailed methodology recording
+- **Validation**: Rigorous statistical testing
+- **Peer Review**: Internal validation processes
+
+### Feature Development
+
+- **User Needs**: Problem-driven development
+- **Incremental**: Build and validate iteratively
+- **Measurement**: Quantify impact and performance
+- **Documentation**: Comprehensive feature documentation
+
+## Risk Management
+
+### Technical Risks
+
+- **Model Drift**: Regular validation and retraining
+- **Performance Issues**: Continuous monitoring and optimization
+- **Security Vulnerabilities**: Regular security audits
+- **Technical Debt**: Scheduled refactoring and cleanup
+
+### Project Risks
+
+- **Scope Creep**: Clear prioritization and boundaries
+- **Timeline Delays**: Realistic scheduling and milestones
+- **Resource Constraints**: Efficient resource utilization
+- **Stakeholder Alignment**: Regular communication and feedback
