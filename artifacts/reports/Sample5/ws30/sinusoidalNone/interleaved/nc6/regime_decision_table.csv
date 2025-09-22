@@ -1,0 +1,4 @@
+,Stickiness,Most_Likely_Next,Next_Prob,Transition_Entropy,Volatile?,Strategy_Note
+Cluster 0,1.0,Cluster 2,0.0,0.004,No,"✅ Trend-friendly, hold longer"
+Cluster 1,0.0,None,0.0,,No,"⚠️ Transitional, exit fast"
+Cluster 2,0.999,Cluster 0,0.001,0.008,No,"✅ Trend-friendly, hold longer"

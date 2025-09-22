@@ -1,0 +1,5402 @@
+{
+  "0": {
+    "cluster_id": 0,
+    "sample_size": 360,
+    "description": "High Volatility Bullish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0073",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "81313.5000",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.8556",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.7932",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.0083",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.5333",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.0250",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.8139",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.1052391944444446,
+        "std": 0.034347752034489976,
+        "min": 1.01964,
+        "max": 1.18638,
+        "median": 1.10484
+      },
+      "High": {
+        "mean": 1.1084114444444444,
+        "std": 0.033957864594585496,
+        "min": 1.02543,
+        "max": 1.1917,
+        "median": 1.10751
+      },
+      "Low": {
+        "mean": 1.1012448333333333,
+        "std": 0.034270252991239585,
+        "min": 1.0146,
+        "max": 1.18492,
+        "median": 1.1007799999999999
+      },
+      "Close": {
+        "mean": 1.1045740277777778,
+        "std": 0.03404107059236585,
+        "min": 1.02266,
+        "max": 1.18775,
+        "median": 1.10378
+      },
+      "Volume": {
+        "mean": 81313.5,
+        "std": 55500.84796752394,
+        "min": 3379.0,
+        "max": 332786.0,
+        "median": 76698.0
+      },
+      "Predictions": {
+        "mean": 0.8555555555555555,
+        "std": 0.7473050726154571,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.7932401762626954,
+        "std": 0.14954707174499485,
+        "min": 0.4544615669992942,
+        "max": 0.9992544997066876,
+        "median": 0.8105008322535484
+      },
+      "ATR": {
+        "mean": 0.007269782267389618,
+        "std": 0.0018656086015789175,
+        "min": 0.0034818423250914,
+        "max": 0.017070666976862,
+        "median": 0.0071893229575042995
+      },
+      "AHMA": {
+        "mean": 1.106834500051136,
+        "std": 0.03414845990463682,
+        "min": 1.0202522743535516,
+        "max": 1.1879451430292771,
+        "median": 1.1050456937251825
+      },
+      "Leavitt_Projection": {
+        "mean": 1.1097009132122044,
+        "std": 0.03451513756377126,
+        "min": 1.0227327357806704,
+        "max": 1.1916583648042929,
+        "median": 1.1072488565940555
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.10812349222188,
+        "std": 0.034853925019519436,
+        "min": 1.0214970201015094,
+        "max": 1.1912881021207036,
+        "median": 1.1059570646837011
+      },
+      "LC_Slope": {
+        "mean": -0.003123972673029376,
+        "std": 0.0023010168494700806,
+        "min": -0.0148080386305249,
+        "max": 0.003138922527665,
+        "median": -0.0028572225041846
+      },
+      "LC_Intercept": {
+        "mean": 1.1128094512314242,
+        "std": 0.03472503221329822,
+        "min": 1.0214266818811004,
+        "max": 1.192130164579685,
+        "median": 1.110203991411796
+      },
+      "LC_Acceleration": {
+        "mean": -0.0006498418976422891,
+        "std": 0.0015874791098167292,
+        "min": -0.0046268314235371,
+        "max": 0.0047185860382494,
+        "median": -0.00062963588775665
+      },
+      "Convolution_Probability": {
+        "mean": -3.1680832589985437,
+        "std": 9.419772878845869,
+        "min": -64.59260215509595,
+        "max": 34.49881889822881,
+        "median": -1.0338824774713222
+      },
+      "Baseline_Bullish": {
+        "mean": 0.48333333333333334,
+        "std": 0.5004176528641353,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.002777777777777778,
+        "std": 0.052704627669472995,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.4861111111111111,
+        "std": 0.5005026875713771,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.40555555555555556,
+        "std": 0.49168260050035123,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": -0.0013038196309030717,
+        "std": 0.0014336880971359196,
+        "min": -0.0049594993509582,
+        "max": 0.0027249893966194,
+        "median": -0.00127024580032885
+      },
+      "LC_Slope_Shift": {
+        "mean": -0.0024741307753870785,
+        "std": 0.002501821968114065,
+        "min": -0.0112519790633855,
+        "max": 0.0057270624006071,
+        "median": -0.0022122368546765
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0017397437616695993,
+        "std": 0.000718383008303789,
+        "min": 0.0004233704093264,
+        "max": 0.0042645618853098,
+        "median": 0.0016610067220852
+      },
+      "LC_Slope_STD": {
+        "mean": 0.003154387860892674,
+        "std": 0.0015248369876234968,
+        "min": 0.0007391101721113,
+        "max": 0.0085292396281117,
+        "median": 0.0028016089230252002
+      },
+      "Threshold": {
+        "mean": 0.0003479487523338783,
+        "std": 0.00014367660166075426,
+        "min": 8.467408186529189e-05,
+        "max": 0.0008529123770619,
+        "median": 0.000332201344417
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0009463163582677653,
+        "std": 0.00045745109628705173,
+        "min": 0.0002217330516333,
+        "max": 0.0025587718884335,
+        "median": 0.00084048267690755
+      },
+      "Trend": {
+        "mean": -0.4,
+        "std": 0.9177907347914778,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.1527777777777778,
+        "std": 0.3602738907900767,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": -0.6361111111111111,
+        "std": 0.5153103171837107,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.09722222222222222,
+        "std": 0.2966724567262795,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.002777777777777778,
+        "std": 0.052704627669472995,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.1112474648949093,
+        "std": 0.03472995726978446,
+        "min": 1.0214970201015094,
+        "max": 1.1918494770933576,
+        "median": 1.1087852194724683
+      },
+      "LP_Prev": {
+        "mean": 1.1118018488826686,
+        "std": 0.034391665915978385,
+        "min": 1.022966923623388,
+        "max": 1.191974702590976,
+        "median": 1.1099079076946046
+      },
+      "LP_Slope": {
+        "mean": -0.002100935670464286,
+        "std": 0.0019513537255739638,
+        "min": -0.0119647530130604,
+        "max": 0.0044848696064339,
+        "median": -0.0018837256111152501
+      },
+      "Trend_Bull": {
+        "mean": 0.008333333333333333,
+        "std": 0.09103245617907073,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.5333333333333333,
+        "std": 0.499581997976258,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.025,
+        "std": 0.15634224296693822,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.8138888888888889,
+        "std": 0.38973798625017114,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.011111111111111112,
+        "std": 0.10496790271522674,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.06666666666666667,
+        "std": 0.24979099898812904,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.005555555555555556,
+        "std": 0.07443171683121777,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.1527777777777778,
+        "std": 0.3602738907900767,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.488888888888889,
+        "std": 2.1097700541085627,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 5.875,
+        "std": 3.6087849327450643,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 6.0
+      },
+      "Year": {
+        "mean": 2021.3138888888889,
+        "std": 2.221401697789093,
+        "min": 2018.0,
+        "max": 2025.0,
+        "median": 2022.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "1",
+        "count": 152,
+        "dominance": 0.4222222222222222,
+        "percentage": "42.2%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 186,
+        "dominance": 0.5166666666666667,
+        "percentage": "51.7%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 359,
+        "dominance": 0.9972222222222222,
+        "percentage": "99.7%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 185,
+        "dominance": 0.5138888888888888,
+        "percentage": "51.4%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Flat",
+        "count": 152,
+        "dominance": 0.4222222222222222,
+        "percentage": "42.2%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 191,
+        "dominance": 0.5305555555555556,
+        "percentage": "53.1%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 214,
+        "dominance": 0.5944444444444444,
+        "percentage": "59.4%"
+      },
+      "Trend": {
+        "mode": "-1.0",
+        "count": 252,
+        "dominance": 0.7,
+        "percentage": "70.0%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 305,
+        "dominance": 0.8472222222222222,
+        "percentage": "84.7%"
+      },
+      "Confirmed_Trend": {
+        "mode": "-1.0",
+        "count": 235,
+        "dominance": 0.6527777777777778,
+        "percentage": "65.3%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 325,
+        "dominance": 0.9027777777777778,
+        "percentage": "90.3%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 359,
+        "dominance": 0.9972222222222222,
+        "percentage": "99.7%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Bearish",
+        "count": 189,
+        "dominance": 0.525,
+        "percentage": "52.5%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 185,
+        "dominance": 0.5138888888888888,
+        "percentage": "51.4%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 232,
+        "dominance": 0.6444444444444445,
+        "percentage": "64.4%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 284,
+        "dominance": 0.7888888888888889,
+        "percentage": "78.9%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 328,
+        "dominance": 0.9111111111111111,
+        "percentage": "91.1%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 357,
+        "dominance": 0.9916666666666667,
+        "percentage": "99.2%"
+      },
+      "Trend_Bear": {
+        "mode": "1",
+        "count": 192,
+        "dominance": 0.5333333333333333,
+        "percentage": "53.3%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 351,
+        "dominance": 0.975,
+        "percentage": "97.5%"
+      },
+      "Expansion_Bear": {
+        "mode": "1",
+        "count": 293,
+        "dominance": 0.8138888888888889,
+        "percentage": "81.4%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 356,
+        "dominance": 0.9888888888888889,
+        "percentage": "98.9%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 336,
+        "dominance": 0.9333333333333333,
+        "percentage": "93.3%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 358,
+        "dominance": 0.9944444444444445,
+        "percentage": "99.4%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 305,
+        "dominance": 0.8472222222222222,
+        "percentage": "84.7%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 358,
+        "dominance": 0.9944444444444445,
+        "percentage": "99.4%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 312,
+        "dominance": 0.8666666666666667,
+        "percentage": "86.7%"
+      },
+      "Day_Of_Week": {
+        "mode": "6",
+        "count": 78,
+        "dominance": 0.21666666666666667,
+        "percentage": "21.7%"
+      },
+      "Month": {
+        "mode": "1",
+        "count": 51,
+        "dominance": 0.14166666666666666,
+        "percentage": "14.2%"
+      },
+      "Year": {
+        "mode": "2019",
+        "count": 83,
+        "dominance": 0.23055555555555557,
+        "percentage": "23.1%"
+      }
+    },
+    "color_suggestion": "#1f77b4"
+  },
+  "1": {
+    "cluster_id": 1,
+    "sample_size": 29,
+    "description": "High Volatility Bullish Bearish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0124",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "274496.8966",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.9310",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8385",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.0690",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.0690",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.2414",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.3103",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.1217037931034481,
+        "std": 0.0190698744122378,
+        "min": 1.07926,
+        "max": 1.15126,
+        "median": 1.1291
+      },
+      "High": {
+        "mean": 1.1304451724137932,
+        "std": 0.015944484630987073,
+        "min": 1.09244,
+        "max": 1.15734,
+        "median": 1.1365
+      },
+      "Low": {
+        "mean": 1.1169613793103448,
+        "std": 0.01873359562850694,
+        "min": 1.07802,
+        "max": 1.14175,
+        "median": 1.1264
+      },
+      "Close": {
+        "mean": 1.1230772413793106,
+        "std": 0.017270307486829964,
+        "min": 1.08565,
+        "max": 1.15126,
+        "median": 1.1291
+      },
+      "Volume": {
+        "mean": 274496.8965517241,
+        "std": 125869.81907350173,
+        "min": 143761.0,
+        "max": 598279.0,
+        "median": 238192.0
+      },
+      "Predictions": {
+        "mean": 0.9310344827586207,
+        "std": 0.9231558637459186,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8384707859449949,
+        "std": 0.1640706328881969,
+        "min": 0.4875884885715333,
+        "max": 0.9989735336581226,
+        "median": 0.9068518771627438
+      },
+      "ATR": {
+        "mean": 0.012388329659910897,
+        "std": 0.002417215601685485,
+        "min": 0.0082468221917742,
+        "max": 0.0173770641444552,
+        "median": 0.0125850353351549
+      },
+      "AHMA": {
+        "mean": 1.123221652796812,
+        "std": 0.019589146948844737,
+        "min": 1.0815199295547702,
+        "max": 1.1494009312561562,
+        "median": 1.129230074515155
+      },
+      "Leavitt_Projection": {
+        "mean": 1.1246105986445412,
+        "std": 0.02311177568287406,
+        "min": 1.0772764995859838,
+        "max": 1.1595822686347874,
+        "median": 1.1273134024435132
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.1263040178975083,
+        "std": 0.02336412616794288,
+        "min": 1.0784459024754909,
+        "max": 1.16418210816185,
+        "median": 1.128129364110448
+      },
+      "LC_Slope": {
+        "mean": 0.0014558472968323238,
+        "std": 0.005597940571289033,
+        "min": -0.006804669709991,
+        "max": 0.0129269080433886,
+        "median": -0.0001681999119018
+      },
+      "LC_Intercept": {
+        "mean": 1.1241202469522595,
+        "std": 0.02588711281646573,
+        "min": 1.0735730901266851,
+        "max": 1.165631657543072,
+        "median": 1.1284736881863204
+      },
+      "LC_Acceleration": {
+        "mean": -0.0003119732573383898,
+        "std": 0.0026009631645478684,
+        "min": -0.0048518842362175,
+        "max": 0.0066049173589348,
+        "median": -0.0006078972597982
+      },
+      "Convolution_Probability": {
+        "mean": 1.5799842022265234,
+        "std": 2.9272750078683267,
+        "min": -2.702141730414124,
+        "max": 9.625750048709603,
+        "median": 0.7569958201912237
+      },
+      "Baseline_Bullish": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.13793103448275862,
+        "std": 0.3509312031717982,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.6206896551724138,
+        "std": 0.49380397379124,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": -0.0003081168002769347,
+        "std": 0.0026017331017975562,
+        "min": -0.0048518842362175,
+        "max": 0.0066049173589348,
+        "median": -0.0006078972597982
+      },
+      "LC_Slope_Shift": {
+        "mean": 0.0017678205541707243,
+        "std": 0.005389849815098125,
+        "min": -0.006804669709991,
+        "max": 0.0129269080433886,
+        "median": 0.0011626809620266
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0023590126194200246,
+        "std": 0.000909209639854365,
+        "min": 0.0011974335414933,
+        "max": 0.0036851134193796,
+        "median": 0.0023171868896068
+      },
+      "LC_Slope_STD": {
+        "mean": 0.003307298461991562,
+        "std": 0.0015443026889564154,
+        "min": 0.0013774300059182,
+        "max": 0.0070795123742907,
+        "median": 0.0033519880669352
+      },
+      "Threshold": {
+        "mean": 0.00047180252388396204,
+        "std": 0.00018184192797086987,
+        "min": 0.0002394867082986,
+        "max": 0.0007370226838759,
+        "median": 0.0004634373779213
+      },
+      "Confirm_Threshold": {
+        "mean": 0.000992189538597438,
+        "std": 0.000463290806686922,
+        "min": 0.0004132290017754,
+        "max": 0.0021238537122872,
+        "median": 0.0010055964200805
+      },
+      "Trend": {
+        "mean": -0.10344827586206896,
+        "std": 1.0122403577569514,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": -0.06896551724137931,
+        "std": 0.7036148745056601,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.4482758620689655,
+        "std": 0.5061201788784758,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.1248481706006759,
+        "std": 0.024759928672331778,
+        "min": 1.0751973609096206,
+        "max": 1.16418210816185,
+        "median": 1.128129364110448
+      },
+      "LP_Prev": {
+        "mean": 1.1230259122099517,
+        "std": 0.02442646231499403,
+        "min": 1.0752292038016409,
+        "max": 1.1595822686347874,
+        "median": 1.1273134024435132
+      },
+      "LP_Slope": {
+        "mean": 0.0015846864345892967,
+        "std": 0.004758813959204767,
+        "min": -0.0038263896844221,
+        "max": 0.0099633123614624,
+        "median": 0.0002662760796612
+      },
+      "Trend_Bull": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.2413793103448276,
+        "std": 0.4354941703556926,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.3103448275862069,
+        "std": 0.4708236154307584,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.034482758620689655,
+        "std": 0.18569533817705192,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.06896551724137931,
+        "std": 0.25788071477756375,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.2758620689655173,
+        "std": 1.9801975320684175,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 4.344827586206897,
+        "std": 0.4837252813149746,
+        "min": 4.0,
+        "max": 5.0,
+        "median": 4.0
+      },
+      "Year": {
+        "mean": 2025.0,
+        "std": 0.0,
+        "min": 2025.0,
+        "max": 2025.0,
+        "median": 2025.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "0",
+        "count": 13,
+        "dominance": 0.4482758620689655,
+        "percentage": "44.8%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 25,
+        "dominance": 0.8620689655172413,
+        "percentage": "86.2%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Sell",
+        "count": 13,
+        "dominance": 0.4482758620689655,
+        "percentage": "44.8%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 19,
+        "dominance": 0.6551724137931034,
+        "percentage": "65.5%"
+      },
+      "ML_Confirmed": {
+        "mode": "1",
+        "count": 18,
+        "dominance": 0.6206896551724138,
+        "percentage": "62.1%"
+      },
+      "Trend": {
+        "mode": "-1.0",
+        "count": 16,
+        "dominance": 0.5517241379310345,
+        "percentage": "55.2%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 15,
+        "dominance": 0.5172413793103449,
+        "percentage": "51.7%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 16,
+        "dominance": 0.5517241379310345,
+        "percentage": "55.2%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 15,
+        "dominance": 0.5172413793103449,
+        "percentage": "51.7%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 25,
+        "dominance": 0.8620689655172413,
+        "percentage": "86.2%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 26,
+        "dominance": 0.896551724137931,
+        "percentage": "89.7%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 22,
+        "dominance": 0.7586206896551724,
+        "percentage": "75.9%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 20,
+        "dominance": 0.6896551724137931,
+        "percentage": "69.0%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 29,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 28,
+        "dominance": 0.9655172413793104,
+        "percentage": "96.6%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 29,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 27,
+        "dominance": 0.9310344827586207,
+        "percentage": "93.1%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 29,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 28,
+        "dominance": 0.9655172413793104,
+        "percentage": "96.6%"
+      },
+      "Day_Of_Week": {
+        "mode": "1",
+        "count": 7,
+        "dominance": 0.2413793103448276,
+        "percentage": "24.1%"
+      },
+      "Month": {
+        "mode": "4",
+        "count": 19,
+        "dominance": 0.6551724137931034,
+        "percentage": "65.5%"
+      },
+      "Year": {
+        "mode": "2025",
+        "count": 29,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      }
+    },
+    "color_suggestion": "#ff7f0e"
+  },
+  "2": {
+    "cluster_id": 2,
+    "sample_size": 219,
+    "description": "Moderate Volatility Bearish with Bear Momentum",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0057",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "28089.0274",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "1.0959",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8095",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.3288",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.0365",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.5525",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.0365",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.117774200913242,
+        "std": 0.01605467286504104,
+        "min": 1.06047,
+        "max": 1.16112,
+        "median": 1.11917
+      },
+      "High": {
+        "mean": 1.121086894977169,
+        "std": 0.015917431343964925,
+        "min": 1.06348,
+        "max": 1.16695,
+        "median": 1.12152
+      },
+      "Low": {
+        "mean": 1.1153622374429222,
+        "std": 0.015953235731098133,
+        "min": 1.05818,
+        "max": 1.16086,
+        "median": 1.11676
+      },
+      "Close": {
+        "mean": 1.1183414155251141,
+        "std": 0.01564317652653412,
+        "min": 1.06183,
+        "max": 1.1633,
+        "median": 1.11932
+      },
+      "Volume": {
+        "mean": 28089.027397260274,
+        "std": 25791.04493223362,
+        "min": 3177.0,
+        "max": 120148.0,
+        "median": 16970.0
+      },
+      "Predictions": {
+        "mean": 1.095890410958904,
+        "std": 0.713520479155072,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8094873192173887,
+        "std": 0.14402969204863802,
+        "min": 0.4777136789013367,
+        "max": 0.997388448154744,
+        "median": 0.8376599792570987
+      },
+      "ATR": {
+        "mean": 0.005657212558465202,
+        "std": 0.0011923808620102738,
+        "min": 0.0036469300150792,
+        "max": 0.0091241216670834,
+        "median": 0.0053393735324717
+      },
+      "AHMA": {
+        "mean": 1.11688962771615,
+        "std": 0.015812678466359146,
+        "min": 1.0584907627868798,
+        "max": 1.1604628811925894,
+        "median": 1.1178846900570658
+      },
+      "Leavitt_Projection": {
+        "mean": 1.1154203238668694,
+        "std": 0.016222868776239747,
+        "min": 1.0561033378565472,
+        "max": 1.159469695531449,
+        "median": 1.1163171648071932
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.1163438541404982,
+        "std": 0.01662688790943208,
+        "min": 1.0593910064110594,
+        "max": 1.16171967218471,
+        "median": 1.116535425116787
+      },
+      "LC_Slope": {
+        "mean": 0.0017117485760512199,
+        "std": 0.002118430953340611,
+        "min": -0.0037402373193884,
+        "max": 0.010983177727925,
+        "median": 0.0016440257097785
+      },
+      "LC_Intercept": {
+        "mean": 1.113776231276421,
+        "std": 0.0165937384274921,
+        "min": 1.0532784371784198,
+        "max": 1.157348040991561,
+        "median": 1.114643724884675
+      },
+      "LC_Acceleration": {
+        "mean": 0.0003431177951033265,
+        "std": 0.0013292234034929515,
+        "min": -0.0031989341729166,
+        "max": 0.0038339458979694,
+        "median": 0.0004165128930408
+      },
+      "Convolution_Probability": {
+        "mean": 0.5876403791518678,
+        "std": 5.433792124060848,
+        "min": -42.25546309248134,
+        "max": 19.132864016944463,
+        "median": 0.3723371997289197
+      },
+      "Baseline_Bullish": {
+        "mean": 0.0136986301369863,
+        "std": 0.11650302412874264,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.2694063926940639,
+        "std": 0.4446678114365299,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.2831050228310502,
+        "std": 0.4515391038593501,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.3698630136986301,
+        "std": 0.48387340016496694,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": 0.0006362265508715407,
+        "std": 0.0012479740828998357,
+        "min": -0.0027271565491762,
+        "max": 0.0046169656781114,
+        "median": 0.0006226648555498
+      },
+      "LC_Slope_Shift": {
+        "mean": 0.0013686307809478873,
+        "std": 0.0023154655657277915,
+        "min": -0.0048444242708309,
+        "max": 0.0075569594416911,
+        "median": 0.0015898514781516
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.001322084425724275,
+        "std": 0.0004253494055494627,
+        "min": 0.0005060946950435,
+        "max": 0.0028598316289673,
+        "median": 0.0012785876215229
+      },
+      "LC_Slope_STD": {
+        "mean": 0.0023650146330361477,
+        "std": 0.0009075217523451614,
+        "min": 0.0005549563984264,
+        "max": 0.0055561703207106,
+        "median": 0.002380138246987
+      },
+      "Threshold": {
+        "mean": 0.00026441688514481417,
+        "std": 8.506988110989271e-05,
+        "min": 0.0001012189390087,
+        "max": 0.0005719663257934,
+        "median": 0.0002557175243045
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0007095043899108092,
+        "std": 0.0002722565257035485,
+        "min": 0.0001664869195279,
+        "max": 0.0016668510962131,
+        "median": 0.0007140414740961
+      },
+      "Trend": {
+        "mean": 0.2420091324200913,
+        "std": 0.9724968243190882,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.1232876712328767,
+        "std": 0.32952031356069555,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": 0.4155251141552511,
+        "std": 0.5714427845530663,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.136986301369863,
+        "std": 0.34462059285901053,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.1146321055644468,
+        "std": 0.01653709050384183,
+        "min": 1.0553159602559663,
+        "max": 1.1588052513892777,
+        "median": 1.115397511767575
+      },
+      "LP_Prev": {
+        "mean": 1.114223692362975,
+        "std": 0.016164084871163442,
+        "min": 1.0524406208107453,
+        "max": 1.1570379823460144,
+        "median": 1.1155844837007067
+      },
+      "LP_Slope": {
+        "mean": 0.001196631503894353,
+        "std": 0.0017980918676722948,
+        "min": -0.0039300029729063,
+        "max": 0.0074917452271965,
+        "median": 0.0013546130280666
+      },
+      "Trend_Bull": {
+        "mean": 0.3287671232876712,
+        "std": 0.47084136639494517,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.0365296803652968,
+        "std": 0.18803379743391957,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.5525114155251142,
+        "std": 0.49837404766184357,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.0365296803652968,
+        "std": 0.18803379743391957,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.045662100456621,
+        "std": 0.20922946223933747,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.0273972602739726,
+        "std": 0.16361198838946076,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.1187214611872146,
+        "std": 0.3242015032673213,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.0410958904109589,
+        "std": 0.19896679205543819,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.3378995433789953,
+        "std": 2.0665481499150276,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 6.748858447488584,
+        "std": 3.658085937697117,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 7.0
+      },
+      "Year": {
+        "mean": 2019.2648401826484,
+        "std": 0.6994075782973638,
+        "min": 2018.0,
+        "max": 2023.0,
+        "median": 2019.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "1",
+        "count": 106,
+        "dominance": 0.4840182648401826,
+        "percentage": "48.4%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 216,
+        "dominance": 0.9863013698630136,
+        "percentage": "98.6%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 160,
+        "dominance": 0.730593607305936,
+        "percentage": "73.1%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 157,
+        "dominance": 0.7168949771689498,
+        "percentage": "71.7%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Flat",
+        "count": 106,
+        "dominance": 0.4840182648401826,
+        "percentage": "48.4%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 137,
+        "dominance": 0.6255707762557078,
+        "percentage": "62.6%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 138,
+        "dominance": 0.6301369863013698,
+        "percentage": "63.0%"
+      },
+      "Trend": {
+        "mode": "1.0",
+        "count": 136,
+        "dominance": 0.6210045662100456,
+        "percentage": "62.1%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 192,
+        "dominance": 0.8767123287671232,
+        "percentage": "87.7%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 110,
+        "dominance": 0.502283105022831,
+        "percentage": "50.2%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 189,
+        "dominance": 0.863013698630137,
+        "percentage": "86.3%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 219,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 125,
+        "dominance": 0.5707762557077626,
+        "percentage": "57.1%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 157,
+        "dominance": 0.7168949771689498,
+        "percentage": "71.7%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 168,
+        "dominance": 0.7671232876712328,
+        "percentage": "76.7%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 189,
+        "dominance": 0.863013698630137,
+        "percentage": "86.3%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 211,
+        "dominance": 0.9634703196347032,
+        "percentage": "96.3%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 147,
+        "dominance": 0.6712328767123288,
+        "percentage": "67.1%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 211,
+        "dominance": 0.9634703196347032,
+        "percentage": "96.3%"
+      },
+      "Expansion_Bull": {
+        "mode": "1",
+        "count": 121,
+        "dominance": 0.5525114155251142,
+        "percentage": "55.3%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 211,
+        "dominance": 0.9634703196347032,
+        "percentage": "96.3%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 209,
+        "dominance": 0.954337899543379,
+        "percentage": "95.4%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 213,
+        "dominance": 0.9726027397260274,
+        "percentage": "97.3%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 193,
+        "dominance": 0.8812785388127854,
+        "percentage": "88.1%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 210,
+        "dominance": 0.958904109589041,
+        "percentage": "95.9%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 194,
+        "dominance": 0.8858447488584474,
+        "percentage": "88.6%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 213,
+        "dominance": 0.9726027397260274,
+        "percentage": "97.3%"
+      },
+      "Day_Of_Week": {
+        "mode": "1",
+        "count": 48,
+        "dominance": 0.2191780821917808,
+        "percentage": "21.9%"
+      },
+      "Month": {
+        "mode": "12",
+        "count": 29,
+        "dominance": 0.1324200913242009,
+        "percentage": "13.2%"
+      },
+      "Year": {
+        "mode": "2019",
+        "count": 164,
+        "dominance": 0.7488584474885844,
+        "percentage": "74.9%"
+      }
+    },
+    "color_suggestion": "#2ca02c"
+  },
+  "3": {
+    "cluster_id": 3,
+    "sample_size": 148,
+    "description": "High Volatility Bearish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0076",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "78638.0203",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.9865",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8089",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.5000",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.0203",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.8176",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.0270",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.189136148648649,
+        "std": 0.02631723380734134,
+        "min": 1.13693,
+        "max": 1.24451,
+        "median": 1.1856499999999999
+      },
+      "High": {
+        "mean": 1.1929080405405406,
+        "std": 0.02623524185484134,
+        "min": 1.14251,
+        "max": 1.24767,
+        "median": 1.18818
+      },
+      "Low": {
+        "mean": 1.1855631756756757,
+        "std": 0.026119337534628233,
+        "min": 1.13548,
+        "max": 1.23849,
+        "median": 1.18158
+      },
+      "Close": {
+        "mean": 1.1891732432432434,
+        "std": 0.026374095650516752,
+        "min": 1.13705,
+        "max": 1.24451,
+        "median": 1.18507
+      },
+      "Volume": {
+        "mean": 78638.02027027027,
+        "std": 31698.652793637128,
+        "min": 25474.0,
+        "max": 196555.0,
+        "median": 74965.5
+      },
+      "Predictions": {
+        "mean": 0.9864864864864865,
+        "std": 0.7735991199940694,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8089207579400193,
+        "std": 0.14040271509379862,
+        "min": 0.4828165165667812,
+        "max": 0.9974532799163992,
+        "median": 0.8211522349029589
+      },
+      "ATR": {
+        "mean": 0.007629446920384545,
+        "std": 0.0013086550746052915,
+        "min": 0.0046770452965931,
+        "max": 0.0099421547751862,
+        "median": 0.00766110081878585
+      },
+      "AHMA": {
+        "mean": 1.1876707999243679,
+        "std": 0.02649978950483347,
+        "min": 1.1377372267985162,
+        "max": 1.2384295136336054,
+        "median": 1.183816705006517
+      },
+      "Leavitt_Projection": {
+        "mean": 1.1854172130287033,
+        "std": 0.0268742861930076,
+        "min": 1.1334841716472863,
+        "max": 1.238957243766167,
+        "median": 1.1819809836529211
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.187603908397083,
+        "std": 0.026615869444476747,
+        "min": 1.1358656325961796,
+        "max": 1.2413711470424706,
+        "median": 1.183341497090891
+      },
+      "LC_Slope": {
+        "mean": 0.0034106349252086623,
+        "std": 0.0023136754340378984,
+        "min": -0.002051205009657,
+        "max": 0.0118116042864748,
+        "median": 0.0034157311367446997
+      },
+      "LC_Intercept": {
+        "mean": 1.1824879560092703,
+        "std": 0.027479646954646095,
+        "min": 1.1270887978033768,
+        "max": 1.2411815245995577,
+        "median": 1.1782771430465555
+      },
+      "LC_Acceleration": {
+        "mean": 0.00016376290245105244,
+        "std": 0.001719238003492679,
+        "min": -0.0041868385242191,
+        "max": 0.0045151442499127,
+        "median": 0.00040828864003535
+      },
+      "Convolution_Probability": {
+        "mean": -10.301886402254539,
+        "std": 12.463333837263658,
+        "min": -61.3651263807798,
+        "max": 15.352342768682655,
+        "median": -6.00158707698194
+      },
+      "Baseline_Bullish": {
+        "mean": 0.006756756756756757,
+        "std": 0.08219949365267863,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.4594594594594595,
+        "std": 0.5000459622191531,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.46621621621621623,
+        "std": 0.5005512680836434,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.41216216216216217,
+        "std": 0.49389544259734014,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": 0.001059449627565887,
+        "std": 0.001699902709664773,
+        "min": -0.0034575216332912,
+        "max": 0.0054848095203745,
+        "median": 0.00111609340446575
+      },
+      "LC_Slope_Shift": {
+        "mean": 0.003246872022757606,
+        "std": 0.0023913701050658764,
+        "min": -0.0017490701907141,
+        "max": 0.0118116042864748,
+        "median": 0.00316044118591545
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.001859753366623228,
+        "std": 0.0006172629102288305,
+        "min": 0.0006463634375623,
+        "max": 0.0036048658975312,
+        "median": 0.0017996280389084999
+      },
+      "LC_Slope_STD": {
+        "mean": 0.003480913013694664,
+        "std": 0.0013823988378605003,
+        "min": 0.0010731378616167,
+        "max": 0.0072894374874741,
+        "median": 0.0033312510867552
+      },
+      "Threshold": {
+        "mean": 0.00037195067332460534,
+        "std": 0.00012345258204576502,
+        "min": 0.0001292726875124,
+        "max": 0.0007209731795062,
+        "median": 0.00035992560778165
+      },
+      "Confirm_Threshold": {
+        "mean": 0.001044273904108365,
+        "std": 0.0004147196513581528,
+        "min": 0.000321941358485,
+        "max": 0.0021868312462422,
+        "median": 0.0009993753260265
+      },
+      "Trend": {
+        "mean": 0.1891891891891892,
+        "std": 0.9852749286632637,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.11486486486486487,
+        "std": 0.31994150504159496,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": 0.5675675675675675,
+        "std": 0.536582308350601,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.08783783783783784,
+        "std": 0.2840200734032254,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.1841932734718745,
+        "std": 0.027145514416248743,
+        "min": 1.1302787628212227,
+        "max": 1.2412447320805289,
+        "median": 1.1802954557401115
+      },
+      "LP_Prev": {
+        "mean": 1.1828849797794112,
+        "std": 0.02733217349821054,
+        "min": 1.1273768943964846,
+        "max": 1.237510439802829,
+        "median": 1.180378298526515
+      },
+      "LP_Slope": {
+        "mean": 0.00253223324929221,
+        "std": 0.0018020711988126035,
+        "min": -0.0010239062456272,
+        "max": 0.0088501380399692,
+        "median": 0.00236927330817855
+      },
+      "Trend_Bull": {
+        "mean": 0.5,
+        "std": 0.5016977977548923,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.5
+      },
+      "Trend_Bear": {
+        "mean": 0.02027027027027027,
+        "std": 0.14140185387822385,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.8175675675675675,
+        "std": 0.3875118986483422,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.02702702702702703,
+        "std": 0.16271279927185697,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.006756756756756757,
+        "std": 0.08219949365267863,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.02702702702702703,
+        "std": 0.16271279927185697,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.17567567567567569,
+        "std": 0.3818361691675821,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.006756756756756757,
+        "std": 0.08219949365267863,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.3513513513513513,
+        "std": 2.026574687532592,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 6.013513513513513,
+        "std": 3.257615852219606,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 6.0
+      },
+      "Year": {
+        "mean": 2019.695945945946,
+        "std": 1.3685425177569834,
+        "min": 2018.0,
+        "max": 2022.0,
+        "median": 2020.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "1",
+        "count": 60,
+        "dominance": 0.40540540540540543,
+        "percentage": "40.5%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 147,
+        "dominance": 0.9932432432432432,
+        "percentage": "99.3%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 80,
+        "dominance": 0.5405405405405406,
+        "percentage": "54.1%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 79,
+        "dominance": 0.5337837837837838,
+        "percentage": "53.4%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Flat",
+        "count": 60,
+        "dominance": 0.40540540540540543,
+        "percentage": "40.5%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 85,
+        "dominance": 0.5743243243243243,
+        "percentage": "57.4%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 87,
+        "dominance": 0.5878378378378378,
+        "percentage": "58.8%"
+      },
+      "Trend": {
+        "mode": "1.0",
+        "count": 88,
+        "dominance": 0.5945945945945946,
+        "percentage": "59.5%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 131,
+        "dominance": 0.8851351351351351,
+        "percentage": "88.5%"
+      },
+      "Confirmed_Trend": {
+        "mode": "1.0",
+        "count": 87,
+        "dominance": 0.5878378378378378,
+        "percentage": "58.8%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 135,
+        "dominance": 0.9121621621621622,
+        "percentage": "91.2%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 148,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Bullish",
+        "count": 73,
+        "dominance": 0.49324324324324326,
+        "percentage": "49.3%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 79,
+        "dominance": 0.5337837837837838,
+        "percentage": "53.4%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 95,
+        "dominance": 0.6418918918918919,
+        "percentage": "64.2%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 118,
+        "dominance": 0.7972972972972973,
+        "percentage": "79.7%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 136,
+        "dominance": 0.918918918918919,
+        "percentage": "91.9%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 74,
+        "dominance": 0.5,
+        "percentage": "50.0%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 145,
+        "dominance": 0.9797297297297297,
+        "percentage": "98.0%"
+      },
+      "Expansion_Bull": {
+        "mode": "1",
+        "count": 121,
+        "dominance": 0.8175675675675675,
+        "percentage": "81.8%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 144,
+        "dominance": 0.972972972972973,
+        "percentage": "97.3%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 147,
+        "dominance": 0.9932432432432432,
+        "percentage": "99.3%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 144,
+        "dominance": 0.972972972972973,
+        "percentage": "97.3%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 122,
+        "dominance": 0.8243243243243243,
+        "percentage": "82.4%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 147,
+        "dominance": 0.9932432432432432,
+        "percentage": "99.3%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 122,
+        "dominance": 0.8243243243243243,
+        "percentage": "82.4%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 147,
+        "dominance": 0.9932432432432432,
+        "percentage": "99.3%"
+      },
+      "Day_Of_Week": {
+        "mode": "2",
+        "count": 33,
+        "dominance": 0.22297297297297297,
+        "percentage": "22.3%"
+      },
+      "Month": {
+        "mode": "8",
+        "count": 19,
+        "dominance": 0.12837837837837837,
+        "percentage": "12.8%"
+      },
+      "Year": {
+        "mode": "2021",
+        "count": 57,
+        "dominance": 0.38513513513513514,
+        "percentage": "38.5%"
+      }
+    },
+    "color_suggestion": "#d62728"
+  },
+  "4": {
+    "cluster_id": 4,
+    "sample_size": 157,
+    "description": "High Volatility Bullish Bearish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0075",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "89508.3121",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "1.0318",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8236",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.0064",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.1274",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.3567",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.1465",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.1712731210191083,
+        "std": 0.036015129617296186,
+        "min": 1.07238,
+        "max": 1.23792,
+        "median": 1.17666
+      },
+      "High": {
+        "mean": 1.175888917197452,
+        "std": 0.0347106163391049,
+        "min": 1.07886,
+        "max": 1.2414,
+        "median": 1.18064
+      },
+      "Low": {
+        "mean": 1.1677508280254778,
+        "std": 0.03605349326867068,
+        "min": 1.0704,
+        "max": 1.23416,
+        "median": 1.17258
+      },
+      "Close": {
+        "mean": 1.1718047770700635,
+        "std": 0.0353053421465449,
+        "min": 1.07694,
+        "max": 1.23904,
+        "median": 1.17666
+      },
+      "Volume": {
+        "mean": 89508.31210191082,
+        "std": 39243.05077741325,
+        "min": 25151.0,
+        "max": 266055.0,
+        "median": 86512.0
+      },
+      "Predictions": {
+        "mean": 1.0318471337579618,
+        "std": 0.8039994751051123,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8236002568698157,
+        "std": 0.14827035037159075,
+        "min": 0.4944926070969547,
+        "max": 0.9989863466784416,
+        "median": 0.8550601048315088
+      },
+      "ATR": {
+        "mean": 0.007547260043908433,
+        "std": 0.0016171471892304642,
+        "min": 0.0045355955085536,
+        "max": 0.0141663210568131,
+        "median": 0.0076624048052801
+      },
+      "AHMA": {
+        "mean": 1.1719173570876076,
+        "std": 0.03623832843856788,
+        "min": 1.0710057244917457,
+        "max": 1.2372493131304148,
+        "median": 1.1778662761765906
+      },
+      "Leavitt_Projection": {
+        "mean": 1.1740512311350562,
+        "std": 0.03682080950106741,
+        "min": 1.071136789373745,
+        "max": 1.2394123564785238,
+        "median": 1.1802837222309497
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.1763978261040984,
+        "std": 0.03623133737867857,
+        "min": 1.0729630719097272,
+        "max": 1.24117775647596,
+        "median": 1.181172780797466
+      },
+      "LC_Slope": {
+        "mean": 0.0017177646776614874,
+        "std": 0.002798534570069528,
+        "min": -0.0047897865845443,
+        "max": 0.011188087991524,
+        "median": 0.001304565001708
+      },
+      "LC_Intercept": {
+        "mean": 1.1738211790876063,
+        "std": 0.03798475466221803,
+        "min": 1.0692480891084073,
+        "max": 1.2418201858454965,
+        "median": 1.1801364495158142
+      },
+      "LC_Acceleration": {
+        "mean": -0.0007295339881860626,
+        "std": 0.0015104133859731703,
+        "min": -0.0053003479676654,
+        "max": 0.0029158635693959,
+        "median": -0.0004616995985338
+      },
+      "Convolution_Probability": {
+        "mean": -6.96487081819043,
+        "std": 19.110400776768046,
+        "min": -88.29178656701613,
+        "max": 42.75059160509007,
+        "median": -2.7780080350900644
+      },
+      "Baseline_Bullish": {
+        "mean": 0.025477707006369428,
+        "std": 0.15807514384747776,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.025477707006369428,
+        "std": 0.15807514384747776,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.47770700636942676,
+        "std": 0.5011011881685469,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": -0.000459998817621531,
+        "std": 0.0013680679722970848,
+        "min": -0.0053003479676654,
+        "max": 0.0029178136151646,
+        "median": -0.0001990313747584
+      },
+      "LC_Slope_Shift": {
+        "mean": 0.0024472986658475478,
+        "std": 0.002356726480138648,
+        "min": -0.0020332562005951,
+        "max": 0.0100506272829132,
+        "median": 0.002054982694426
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0013712823999606442,
+        "std": 0.0005463700194203118,
+        "min": 0.0004970062801181,
+        "max": 0.0033783772165383,
+        "median": 0.0012380562554058
+      },
+      "LC_Slope_STD": {
+        "mean": 0.0019831938225635583,
+        "std": 0.0010027382262801543,
+        "min": 0.0004272045392251,
+        "max": 0.0058636535387075,
+        "median": 0.0018038594895442
+      },
+      "Threshold": {
+        "mean": 0.0002742564799920868,
+        "std": 0.0001092740038840612,
+        "min": 9.940125602362364e-05,
+        "max": 0.0006756754433076,
+        "median": 0.0002476112510811
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0005949581467690363,
+        "std": 0.00030082146788404596,
+        "min": 0.0001281613617675,
+        "max": 0.0017590960616122,
+        "median": 0.0005411578468632
+      },
+      "Trend": {
+        "mean": -0.28662420382165604,
+        "std": 0.9611088375493944,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.1592356687898089,
+        "std": 0.36706657923512565,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": 0.1337579617834395,
+        "std": 0.670777786213788,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.17834394904458598,
+        "std": 0.38402698745603997,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.1746800614264372,
+        "std": 0.03735703989047493,
+        "min": 1.0704864167088473,
+        "max": 1.2413711470424706,
+        "median": 1.18085970958301
+      },
+      "LP_Prev": {
+        "mean": 1.1720215973703136,
+        "std": 0.03772666146245529,
+        "min": 1.0690555901935868,
+        "max": 1.2394081856496395,
+        "median": 1.1781518856723692
+      },
+      "LP_Slope": {
+        "mean": 0.0020296337647425877,
+        "std": 0.0022211368567603257,
+        "min": -0.0028393770827503,
+        "max": 0.0091612421230296,
+        "median": 0.0016911079851813
+      },
+      "Trend_Bull": {
+        "mean": 0.006369426751592357,
+        "std": 0.07980868844676223,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.12738853503184713,
+        "std": 0.33447461000725714,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.35668789808917195,
+        "std": 0.4805544187746972,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.1464968152866242,
+        "std": 0.35473512372277594,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.01910828025477707,
+        "std": 0.13734373776329498,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.08280254777070063,
+        "std": 0.2764654065504548,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.08280254777070063,
+        "std": 0.2764654065504548,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.03821656050955414,
+        "std": 0.19233218854272038,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.248407643312102,
+        "std": 1.96982379452571,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 7.305732484076433,
+        "std": 2.9300879928639003,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 7.0
+      },
+      "Year": {
+        "mean": 2020.031847133758,
+        "std": 1.1789846901291974,
+        "min": 2018.0,
+        "max": 2023.0,
+        "median": 2020.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "1",
+        "count": 56,
+        "dominance": 0.35668789808917195,
+        "percentage": "35.7%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 153,
+        "dominance": 0.9745222929936306,
+        "percentage": "97.5%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 157,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 153,
+        "dominance": 0.9745222929936306,
+        "percentage": "97.5%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Flat",
+        "count": 56,
+        "dominance": 0.35668789808917195,
+        "percentage": "35.7%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 100,
+        "dominance": 0.6369426751592356,
+        "percentage": "63.7%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 82,
+        "dominance": 0.5222929936305732,
+        "percentage": "52.2%"
+      },
+      "Trend": {
+        "mode": "-1.0",
+        "count": 101,
+        "dominance": 0.643312101910828,
+        "percentage": "64.3%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 132,
+        "dominance": 0.8407643312101911,
+        "percentage": "84.1%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 84,
+        "dominance": 0.535031847133758,
+        "percentage": "53.5%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 129,
+        "dominance": 0.821656050955414,
+        "percentage": "82.2%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 157,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 92,
+        "dominance": 0.5859872611464968,
+        "percentage": "58.6%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 153,
+        "dominance": 0.9745222929936306,
+        "percentage": "97.5%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 155,
+        "dominance": 0.9872611464968153,
+        "percentage": "98.7%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 153,
+        "dominance": 0.9745222929936306,
+        "percentage": "97.5%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 155,
+        "dominance": 0.9872611464968153,
+        "percentage": "98.7%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 156,
+        "dominance": 0.9936305732484076,
+        "percentage": "99.4%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 137,
+        "dominance": 0.8726114649681529,
+        "percentage": "87.3%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 101,
+        "dominance": 0.643312101910828,
+        "percentage": "64.3%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 134,
+        "dominance": 0.8535031847133758,
+        "percentage": "85.4%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 154,
+        "dominance": 0.9808917197452229,
+        "percentage": "98.1%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 144,
+        "dominance": 0.9171974522292994,
+        "percentage": "91.7%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 144,
+        "dominance": 0.9171974522292994,
+        "percentage": "91.7%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 151,
+        "dominance": 0.9617834394904459,
+        "percentage": "96.2%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 146,
+        "dominance": 0.9299363057324841,
+        "percentage": "93.0%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 155,
+        "dominance": 0.9872611464968153,
+        "percentage": "98.7%"
+      },
+      "Day_Of_Week": {
+        "mode": "2",
+        "count": 37,
+        "dominance": 0.2356687898089172,
+        "percentage": "23.6%"
+      },
+      "Month": {
+        "mode": "7",
+        "count": 28,
+        "dominance": 0.17834394904458598,
+        "percentage": "17.8%"
+      },
+      "Year": {
+        "mode": "2020",
+        "count": 70,
+        "dominance": 0.445859872611465,
+        "percentage": "44.6%"
+      }
+    },
+    "color_suggestion": "#9467bd"
+  },
+  "5": {
+    "cluster_id": 5,
+    "sample_size": 135,
+    "description": "High Volatility Bullish Bearish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0114",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "132458.7407",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.9333",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.7955",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.2074",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.1926",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.3926",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.2444",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.0348311111111113,
+        "std": 0.042778665097945597,
+        "min": 0.97036,
+        "max": 1.14416,
+        "median": 1.02468
+      },
+      "High": {
+        "mean": 1.0401966666666667,
+        "std": 0.04189852986057639,
+        "min": 0.9735,
+        "max": 1.14488,
+        "median": 1.03082
+      },
+      "Low": {
+        "mean": 1.0296937037037037,
+        "std": 0.04313459784159729,
+        "min": 0.96315,
+        "max": 1.14026,
+        "median": 1.01786
+      },
+      "Close": {
+        "mean": 1.0351734074074077,
+        "std": 0.042651544847228794,
+        "min": 0.97036,
+        "max": 1.14233,
+        "median": 1.02468
+      },
+      "Volume": {
+        "mean": 132458.74074074073,
+        "std": 40785.49878911694,
+        "min": 16319.0,
+        "max": 285992.0,
+        "median": 128816.0
+      },
+      "Predictions": {
+        "mean": 0.9333333333333333,
+        "std": 0.7841717752726939,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.795473929276196,
+        "std": 0.1500300023133982,
+        "min": 0.4900977374895425,
+        "max": 0.9944937325726172,
+        "median": 0.8180758246024922
+      },
+      "ATR": {
+        "mean": 0.011362123459407266,
+        "std": 0.002119886766242103,
+        "min": 0.005804350620571,
+        "max": 0.0183584445564018,
+        "median": 0.0111227659037576
+      },
+      "AHMA": {
+        "mean": 1.034540369293559,
+        "std": 0.04284414936833764,
+        "min": 0.9709575380891398,
+        "max": 1.144294476625786,
+        "median": 1.022103246308714
+      },
+      "Leavitt_Projection": {
+        "mean": 1.0349355493533836,
+        "std": 0.04434566904125999,
+        "min": 0.9556830722442184,
+        "max": 1.1500495920377931,
+        "median": 1.0265067976467708
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.0374257187659988,
+        "std": 0.04610794955298302,
+        "min": 0.9538005234644644,
+        "max": 1.157366192143805,
+        "median": 1.0302960022770895
+      },
+      "LC_Slope": {
+        "mean": 0.002360572746637038,
+        "std": 0.006374320439747841,
+        "min": -0.0140105139804398,
+        "max": 0.0202513094374423,
+        "median": 0.0025714758003387
+      },
+      "LC_Intercept": {
+        "mean": 1.0338848596460428,
+        "std": 0.04556568252350534,
+        "min": 0.9447772920557244,
+        "max": 1.150762072056141,
+        "median": 1.030297499951908
+      },
+      "LC_Acceleration": {
+        "mean": -0.0006617998162502298,
+        "std": 0.0033803120472603223,
+        "min": -0.0102218106523983,
+        "max": 0.0086615078224017,
+        "median": -0.001024579915914
+      },
+      "Convolution_Probability": {
+        "mean": 1.6401630490122383,
+        "std": 11.980684341976588,
+        "min": -46.93888967150863,
+        "max": 38.17880013989733,
+        "median": 1.9290616443306543
+      },
+      "Baseline_Bullish": {
+        "mean": 0.1259259259259259,
+        "std": 0.3330014931979796,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.17777777777777778,
+        "std": 0.38374950370266253,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.3037037037037037,
+        "std": 0.4615689349410314,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.4148148148148148,
+        "std": 0.49452502743941884,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": -0.00013455571912648613,
+        "std": 0.003560539969213463,
+        "min": -0.0102218106523983,
+        "max": 0.0086615078224017,
+        "median": -0.0003101217252219
+      },
+      "LC_Slope_Shift": {
+        "mean": 0.0030223725628872712,
+        "std": 0.006338956947069069,
+        "min": -0.0140105139804398,
+        "max": 0.0202513094374423,
+        "median": 0.0030470935137452
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.003387569327320963,
+        "std": 0.0013522417138977939,
+        "min": 0.0015455998172957,
+        "max": 0.0077809436747214,
+        "median": 0.0029435543376872
+      },
+      "LC_Slope_STD": {
+        "mean": 0.006174322537088659,
+        "std": 0.002901510207105664,
+        "min": 0.0015806622240771,
+        "max": 0.0153744982130936,
+        "median": 0.005812495364108
+      },
+      "Threshold": {
+        "mean": 0.0006775138654641504,
+        "std": 0.0002704483427795572,
+        "min": 0.0003091199634591,
+        "max": 0.0015561887349442,
+        "median": 0.0005887108675374
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0018522967611265648,
+        "std": 0.0008704530621316946,
+        "min": 0.0004741986672231,
+        "max": 0.004612349463928,
+        "median": 0.0017437486092324
+      },
+      "Trend": {
+        "mean": -0.15555555555555556,
+        "std": 0.9915062163770975,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.1111111111111111,
+        "std": 0.3154401489382559,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": 0.07407407407407407,
+        "std": 0.7084735496766882,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.16296296296296298,
+        "std": 0.370707419881683,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.0350651460193616,
+        "std": 0.04552456449743479,
+        "min": 0.9477850358586378,
+        "max": 1.1529634454186957,
+        "median": 1.0302930069274536
+      },
+      "LP_Prev": {
+        "mean": 1.0326037695515875,
+        "std": 0.0435428091292366,
+        "min": 0.9544208344758652,
+        "max": 1.1443542731531506,
+        "median": 1.0265067976467708
+      },
+      "LP_Slope": {
+        "mean": 0.0023317798017962387,
+        "std": 0.004779354350793612,
+        "min": -0.0089426563397643,
+        "max": 0.0141269975450386,
+        "median": 0.0027847913271263
+      },
+      "Trend_Bull": {
+        "mean": 0.2074074074074074,
+        "std": 0.4069599029772934,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.1925925925925926,
+        "std": 0.39580441982207704,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.3925925925925926,
+        "std": 0.49014612953988507,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.24444444444444444,
+        "std": 0.4313579160526599,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.05185185185185185,
+        "std": 0.2225536500308801,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.06666666666666667,
+        "std": 0.2503728562847401,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.1111111111111111,
+        "std": 0.3154401489382559,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.08148148148148149,
+        "std": 0.27459201355508617,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.3925925925925924,
+        "std": 2.109312317364009,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 7.444444444444445,
+        "std": 2.928671102712064,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 8.0
+      },
+      "Year": {
+        "mean": 2021.9481481481482,
+        "std": 1.0244657764620873,
+        "min": 2019.0,
+        "max": 2025.0,
+        "median": 2022.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "1",
+        "count": 52,
+        "dominance": 0.3851851851851852,
+        "percentage": "38.5%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 118,
+        "dominance": 0.8740740740740741,
+        "percentage": "87.4%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 111,
+        "dominance": 0.8222222222222222,
+        "percentage": "82.2%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 94,
+        "dominance": 0.6962962962962963,
+        "percentage": "69.6%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Flat",
+        "count": 52,
+        "dominance": 0.3851851851851852,
+        "percentage": "38.5%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 73,
+        "dominance": 0.5407407407407407,
+        "percentage": "54.1%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 79,
+        "dominance": 0.5851851851851851,
+        "percentage": "58.5%"
+      },
+      "Trend": {
+        "mode": "-1.0",
+        "count": 78,
+        "dominance": 0.5777777777777777,
+        "percentage": "57.8%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 120,
+        "dominance": 0.8888888888888888,
+        "percentage": "88.9%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 67,
+        "dominance": 0.4962962962962963,
+        "percentage": "49.6%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 113,
+        "dominance": 0.837037037037037,
+        "percentage": "83.7%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 135,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 77,
+        "dominance": 0.5703703703703704,
+        "percentage": "57.0%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 94,
+        "dominance": 0.6962962962962963,
+        "percentage": "69.6%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 102,
+        "dominance": 0.7555555555555555,
+        "percentage": "75.6%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 115,
+        "dominance": 0.8518518518518519,
+        "percentage": "85.2%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 129,
+        "dominance": 0.9555555555555556,
+        "percentage": "95.6%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 107,
+        "dominance": 0.7925925925925926,
+        "percentage": "79.3%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 109,
+        "dominance": 0.8074074074074075,
+        "percentage": "80.7%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 82,
+        "dominance": 0.6074074074074074,
+        "percentage": "60.7%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 102,
+        "dominance": 0.7555555555555555,
+        "percentage": "75.6%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 128,
+        "dominance": 0.9481481481481482,
+        "percentage": "94.8%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 126,
+        "dominance": 0.9333333333333333,
+        "percentage": "93.3%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 120,
+        "dominance": 0.8888888888888888,
+        "percentage": "88.9%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 124,
+        "dominance": 0.9185185185185185,
+        "percentage": "91.9%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 123,
+        "dominance": 0.9111111111111111,
+        "percentage": "91.1%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 126,
+        "dominance": 0.9333333333333333,
+        "percentage": "93.3%"
+      },
+      "Day_Of_Week": {
+        "mode": "0",
+        "count": 29,
+        "dominance": 0.21481481481481482,
+        "percentage": "21.5%"
+      },
+      "Month": {
+        "mode": "10",
+        "count": 22,
+        "dominance": 0.16296296296296298,
+        "percentage": "16.3%"
+      },
+      "Year": {
+        "mode": "2022",
+        "count": 104,
+        "dominance": 0.7703703703703704,
+        "percentage": "77.0%"
+      }
+    },
+    "color_suggestion": "#8c564b"
+  },
+  "6": {
+    "cluster_id": 6,
+    "sample_size": 143,
+    "description": "High Volatility Bullish Bearish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0075",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "72848.3846",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "1.0769",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8061",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.1469",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.0070",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.1608",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.2797",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.1614702797202798,
+        "std": 0.025060187463302293,
+        "min": 1.11776,
+        "max": 1.23376,
+        "median": 1.16044
+      },
+      "High": {
+        "mean": 1.165642097902098,
+        "std": 0.02517871756271601,
+        "min": 1.12298,
+        "max": 1.23884,
+        "median": 1.16397
+      },
+      "Low": {
+        "mean": 1.1578917482517483,
+        "std": 0.025126164896677922,
+        "min": 1.11684,
+        "max": 1.22853,
+        "median": 1.15656
+      },
+      "Close": {
+        "mean": 1.1619048251748254,
+        "std": 0.025419157183231712,
+        "min": 1.11776,
+        "max": 1.23376,
+        "median": 1.16028
+      },
+      "Volume": {
+        "mean": 72848.38461538461,
+        "std": 26634.66659775497,
+        "min": 21092.0,
+        "max": 196249.0,
+        "median": 69687.0
+      },
+      "Predictions": {
+        "mean": 1.0769230769230769,
+        "std": 0.848170550522455,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8060717299970352,
+        "std": 0.15432353812166807,
+        "min": 0.4863056367770251,
+        "max": 0.998057979991997,
+        "median": 0.8241489716794275
+      },
+      "ATR": {
+        "mean": 0.007541138164755804,
+        "std": 0.001392513007004336,
+        "min": 0.0045698841720812,
+        "max": 0.010224484888661,
+        "median": 0.0077608796141855
+      },
+      "AHMA": {
+        "mean": 1.1606395024264065,
+        "std": 0.024905104985508072,
+        "min": 1.119054664818806,
+        "max": 1.2300285772690671,
+        "median": 1.1593942063256362
+      },
+      "Leavitt_Projection": {
+        "mean": 1.1579433593205684,
+        "std": 0.024965735481313433,
+        "min": 1.115453740307013,
+        "max": 1.2300633336055218,
+        "median": 1.1574542700730912
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.155397277356456,
+        "std": 0.025004545691875775,
+        "min": 1.113531174308172,
+        "max": 1.22843695898366,
+        "median": 1.1555031411127212
+      },
+      "LC_Slope": {
+        "mean": -0.0014392959959465081,
+        "std": 0.0027093128974090895,
+        "min": -0.0086125538571804,
+        "max": 0.0081993240945201,
+        "median": -0.0013564161763743
+      },
+      "LC_Intercept": {
+        "mean": 1.1575562213503758,
+        "std": 0.025171955379204945,
+        "min": 1.1128961579537604,
+        "max": 1.2299743460522068,
+        "median": 1.1582375714817514
+      },
+      "LC_Acceleration": {
+        "mean": 0.0012926028075572673,
+        "std": 0.0015703772280790894,
+        "min": -0.0024688719845737,
+        "max": 0.0054848095203745,
+        "median": 0.0012141187099021
+      },
+      "Convolution_Probability": {
+        "mean": 4.976597461362919,
+        "std": 8.937461277216743,
+        "min": -16.654542863282035,
+        "max": 48.29326350357418,
+        "median": 2.2164199936706925
+      },
+      "Baseline_Bullish": {
+        "mean": 0.006993006993006993,
+        "std": 0.08362420100070907,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.02097902097902098,
+        "std": 0.14381773816293447,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.027972027972027972,
+        "std": 0.16547226243268312,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.5034965034965035,
+        "std": 0.5017452060042544,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": 0.0008870047099471117,
+        "std": 0.0014674402741866926,
+        "min": -0.0024688719845737,
+        "max": 0.0045847451983849,
+        "median": 0.0008340633029555
+      },
+      "LC_Slope_Shift": {
+        "mean": -0.0027318988035037856,
+        "std": 0.0021950184370528817,
+        "min": -0.0086125538571804,
+        "max": 0.0027145145741456,
+        "median": -0.0024100858895093
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0015826008244909807,
+        "std": 0.0006259469180731496,
+        "min": 0.0005577535153177,
+        "max": 0.0032982892871975,
+        "median": 0.0013867268784809
+      },
+      "LC_Slope_STD": {
+        "mean": 0.00239681425343145,
+        "std": 0.0012325626779546488,
+        "min": 0.0004153106927316,
+        "max": 0.0058607792386964,
+        "median": 0.0022112795402509
+      },
+      "Threshold": {
+        "mean": 0.0003165201648981546,
+        "std": 0.00012518938361463197,
+        "min": 0.0001115507030635,
+        "max": 0.0006596578574395,
+        "median": 0.0002773453756961
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0007190442760293958,
+        "std": 0.0003697688033863984,
+        "min": 0.0001245932078194,
+        "max": 0.0017582337716089,
+        "median": 0.0006633838620752
+      },
+      "Trend": {
+        "mean": 0.5664335664335665,
+        "std": 0.8270041006714125,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.08391608391608392,
+        "std": 0.2782364861125777,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": -0.02097902097902098,
+        "std": 0.6332181551022897,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.13286713286713286,
+        "std": 0.3406241627515175,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.1568365733524024,
+        "std": 0.025043105610915307,
+        "min": 1.113531174308172,
+        "max": 1.2294618836960245,
+        "median": 1.1567826392658809
+      },
+      "LP_Prev": {
+        "mean": 1.1599403392943914,
+        "std": 0.02508056786385927,
+        "min": 1.115453740307013,
+        "max": 1.2312830737394589,
+        "median": 1.159918093562439
+      },
+      "LP_Slope": {
+        "mean": -0.001996979973823109,
+        "std": 0.002009835204417679,
+        "min": -0.0073794016165971,
+        "max": 0.0046722054230559,
+        "median": -0.0020001067599444
+      },
+      "Trend_Bull": {
+        "mean": 0.14685314685314685,
+        "std": 0.35520361068385053,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.006993006993006993,
+        "std": 0.08362420100070907,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.16083916083916083,
+        "std": 0.368673863476323,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.27972027972027974,
+        "std": 0.45043944748816384,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.0979020979020979,
+        "std": 0.29822680929839324,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.013986013986013986,
+        "std": 0.11784532629584618,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.1048951048951049,
+        "std": 0.3074952584836938,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.3916083916083917,
+        "std": 1.9393441792427895,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 8.265734265734265,
+        "std": 2.6134835878763965,
+        "min": 2.0,
+        "max": 12.0,
+        "median": 9.0
+      },
+      "Year": {
+        "mean": 2019.3496503496503,
+        "std": 1.3802364629964998,
+        "min": 2018.0,
+        "max": 2021.0,
+        "median": 2019.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "2",
+        "count": 57,
+        "dominance": 0.3986013986013986,
+        "percentage": "39.9%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 142,
+        "dominance": 0.993006993006993,
+        "percentage": "99.3%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 140,
+        "dominance": 0.9790209790209791,
+        "percentage": "97.9%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 139,
+        "dominance": 0.972027972027972,
+        "percentage": "97.2%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Buy",
+        "count": 57,
+        "dominance": 0.3986013986013986,
+        "percentage": "39.9%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 80,
+        "dominance": 0.5594405594405595,
+        "percentage": "55.9%"
+      },
+      "ML_Confirmed": {
+        "mode": "1",
+        "count": 72,
+        "dominance": 0.5034965034965035,
+        "percentage": "50.3%"
+      },
+      "Trend": {
+        "mode": "1.0",
+        "count": 112,
+        "dominance": 0.7832167832167832,
+        "percentage": "78.3%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 131,
+        "dominance": 0.916083916083916,
+        "percentage": "91.6%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 86,
+        "dominance": 0.6013986013986014,
+        "percentage": "60.1%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 124,
+        "dominance": 0.8671328671328671,
+        "percentage": "86.7%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 143,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 90,
+        "dominance": 0.6293706293706294,
+        "percentage": "62.9%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 139,
+        "dominance": 0.972027972027972,
+        "percentage": "97.2%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 139,
+        "dominance": 0.972027972027972,
+        "percentage": "97.2%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 140,
+        "dominance": 0.9790209790209791,
+        "percentage": "97.9%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 141,
+        "dominance": 0.986013986013986,
+        "percentage": "98.6%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 122,
+        "dominance": 0.8531468531468531,
+        "percentage": "85.3%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 142,
+        "dominance": 0.993006993006993,
+        "percentage": "99.3%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 120,
+        "dominance": 0.8391608391608392,
+        "percentage": "83.9%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 103,
+        "dominance": 0.7202797202797203,
+        "percentage": "72.0%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 129,
+        "dominance": 0.9020979020979021,
+        "percentage": "90.2%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 143,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 141,
+        "dominance": 0.986013986013986,
+        "percentage": "98.6%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 128,
+        "dominance": 0.8951048951048951,
+        "percentage": "89.5%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 143,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 128,
+        "dominance": 0.8951048951048951,
+        "percentage": "89.5%"
+      },
+      "Day_Of_Week": {
+        "mode": "2",
+        "count": 34,
+        "dominance": 0.23776223776223776,
+        "percentage": "23.8%"
+      },
+      "Month": {
+        "mode": "11",
+        "count": 30,
+        "dominance": 0.2097902097902098,
+        "percentage": "21.0%"
+      },
+      "Year": {
+        "mode": "2018",
+        "count": 70,
+        "dominance": 0.48951048951048953,
+        "percentage": "49.0%"
+      }
+    },
+    "color_suggestion": "#e377c2"
+  },
+  "7": {
+    "cluster_id": 7,
+    "sample_size": 370,
+    "description": "High Volatility Bearish with Bear Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0073",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "104381.0297",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.9703",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.7944",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.3243",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.0432",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.5243",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.0919",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.0812825405405406,
+        "std": 0.023400375568054334,
+        "min": 1.01936,
+        "max": 1.15532,
+        "median": 1.08321
+      },
+      "High": {
+        "mean": 1.0850635675675675,
+        "std": 0.023332255532065034,
+        "min": 1.02474,
+        "max": 1.15974,
+        "median": 1.0864
+      },
+      "Low": {
+        "mean": 1.0777757567567567,
+        "std": 0.023758567864809167,
+        "min": 1.01544,
+        "max": 1.15285,
+        "median": 1.079805
+      },
+      "Close": {
+        "mean": 1.0814891891891891,
+        "std": 0.023723793377968316,
+        "min": 1.01596,
+        "max": 1.15958,
+        "median": 1.08319
+      },
+      "Volume": {
+        "mean": 104381.02972972974,
+        "std": 48398.943445283076,
+        "min": 22822.0,
+        "max": 398838.0,
+        "median": 90459.5
+      },
+      "Predictions": {
+        "mean": 0.9702702702702702,
+        "std": 0.7627382083339612,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.7943576786957706,
+        "std": 0.15057271175071058,
+        "min": 0.4762157808992403,
+        "max": 0.9978543684275586,
+        "median": 0.81237305458554
+      },
+      "ATR": {
+        "mean": 0.007339038329063902,
+        "std": 0.0017798869592502956,
+        "min": 0.0041584628989728,
+        "max": 0.0129815526651174,
+        "median": 0.00726662537788555
+      },
+      "AHMA": {
+        "mean": 1.0806043398160483,
+        "std": 0.023480467193636032,
+        "min": 1.020384761099973,
+        "max": 1.1544563163069776,
+        "median": 1.0827386272054365
+      },
+      "Leavitt_Projection": {
+        "mean": 1.0798821180051539,
+        "std": 0.023929552336323864,
+        "min": 1.0206916494058549,
+        "max": 1.1524524108970189,
+        "median": 1.082101427226789
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.0812369444522176,
+        "std": 0.02428338139627144,
+        "min": 1.020178588849431,
+        "max": 1.152550336917023,
+        "median": 1.0824837623793477
+      },
+      "LC_Slope": {
+        "mean": 0.0018663784009748789,
+        "std": 0.002326025982165474,
+        "min": -0.002738186943225,
+        "max": 0.0130676650970971,
+        "median": 0.0014550530375072
+      },
+      "LC_Intercept": {
+        "mean": 1.0784373768507556,
+        "std": 0.024249022237480697,
+        "min": 1.0193973979053328,
+        "max": 1.152217612352589,
+        "median": 1.079873242552663
+      },
+      "LC_Acceleration": {
+        "mean": 6.87863196283661e-05,
+        "std": 0.0016919342721522922,
+        "min": -0.004027372048905,
+        "max": 0.0067848996020747,
+        "median": 2.385558831985435e-05
+      },
+      "Convolution_Probability": {
+        "mean": 10.149793622185571,
+        "std": 20.589638354186874,
+        "min": -21.28739968244528,
+        "max": 181.988467527448,
+        "median": 3.635678455937449
+      },
+      "Baseline_Bullish": {
+        "mean": 0.013513513513513514,
+        "std": 0.11561585342048693,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.27837837837837837,
+        "std": 0.44880759521850616,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.2918918918918919,
+        "std": 0.4552484525977184,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.3864864864864865,
+        "std": 0.4876035986993805,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": 0.0004766409513514144,
+        "std": 0.0015277173959418009,
+        "min": -0.003270813071547,
+        "max": 0.0067848996020747,
+        "median": 0.0005208126983633
+      },
+      "LC_Slope_Shift": {
+        "mean": 0.0017975920813465122,
+        "std": 0.0021953426815871876,
+        "min": -0.0033048037291132,
+        "max": 0.011188087991524,
+        "median": 0.00142647414629345
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0014999108779575631,
+        "std": 0.0005709709025840006,
+        "min": 0.0005153613485607,
+        "max": 0.0030660480143212,
+        "median": 0.0013898206088155
+      },
+      "LC_Slope_STD": {
+        "mean": 0.0022732805047493156,
+        "std": 0.0010529688669195195,
+        "min": 0.0005604579067345,
+        "max": 0.0061868584591352,
+        "median": 0.00208348330643355
+      },
+      "Threshold": {
+        "mean": 0.0002999821755914706,
+        "std": 0.00011419418051680205,
+        "min": 0.0001030722697121,
+        "max": 0.0006132096028642,
+        "median": 0.0002779641217631
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0006819841514247566,
+        "std": 0.00031589066007585843,
+        "min": 0.0001681373720203,
+        "max": 0.0018560575377405,
+        "median": 0.00062504499193005
+      },
+      "Trend": {
+        "mean": 0.03783783783783784,
+        "std": 1.0006370196913985,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.10810810810810811,
+        "std": 0.3109373697411749,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": 0.3324324324324324,
+        "std": 0.63781217089434,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.21621621621621623,
+        "std": 0.41222084321945707,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.002702702702702703,
+        "std": 0.05198752449100364,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.079370566051243,
+        "std": 0.02420466329504768,
+        "min": 1.020178588849431,
+        "max": 1.1523285205407336,
+        "median": 1.0808504919079507
+      },
+      "LP_Prev": {
+        "mean": 1.0783913527907503,
+        "std": 0.023804690105849898,
+        "min": 1.0206916494058549,
+        "max": 1.152145473573387,
+        "median": 1.079944918784782
+      },
+      "LP_Slope": {
+        "mean": 0.0014907652144034189,
+        "std": 0.0018000308059394436,
+        "min": -0.0017466527292742,
+        "max": 0.0088326587228906,
+        "median": 0.0012313757501344
+      },
+      "Trend_Bull": {
+        "mean": 0.32432432432432434,
+        "std": 0.46875572215067435,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.043243243243243246,
+        "std": 0.20367962054867256,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.5243243243243243,
+        "std": 0.5000842234784412,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.0918918918918919,
+        "std": 0.2892644427167973,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.02972972972972973,
+        "std": 0.1700707088161178,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.062162162162162166,
+        "std": 0.24177679167488833,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.15405405405405406,
+        "std": 0.36148938714164275,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.05675675675675676,
+        "std": 0.23169054745084172,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.4405405405405407,
+        "std": 2.054271702416528,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 5.921621621621622,
+        "std": 3.56538880954334,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 5.0
+      },
+      "Year": {
+        "mean": 2023.3702702702703,
+        "std": 1.0362965289248611,
+        "min": 2020.0,
+        "max": 2025.0,
+        "median": 2024.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "1",
+        "count": 155,
+        "dominance": 0.4189189189189189,
+        "percentage": "41.9%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 365,
+        "dominance": 0.9864864864864865,
+        "percentage": "98.6%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 267,
+        "dominance": 0.7216216216216216,
+        "percentage": "72.2%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 262,
+        "dominance": 0.7081081081081081,
+        "percentage": "70.8%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Flat",
+        "count": 155,
+        "dominance": 0.4189189189189189,
+        "percentage": "41.9%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 192,
+        "dominance": 0.518918918918919,
+        "percentage": "51.9%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 227,
+        "dominance": 0.6135135135135135,
+        "percentage": "61.4%"
+      },
+      "Trend": {
+        "mode": "1.0",
+        "count": 192,
+        "dominance": 0.518918918918919,
+        "percentage": "51.9%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 330,
+        "dominance": 0.8918918918918919,
+        "percentage": "89.2%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 179,
+        "dominance": 0.4837837837837838,
+        "percentage": "48.4%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 290,
+        "dominance": 0.7837837837837838,
+        "percentage": "78.4%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 369,
+        "dominance": 0.9972972972972973,
+        "percentage": "99.7%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 199,
+        "dominance": 0.5378378378378378,
+        "percentage": "53.8%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 262,
+        "dominance": 0.7081081081081081,
+        "percentage": "70.8%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 293,
+        "dominance": 0.7918918918918919,
+        "percentage": "79.2%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 320,
+        "dominance": 0.8648648648648649,
+        "percentage": "86.5%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 350,
+        "dominance": 0.9459459459459459,
+        "percentage": "94.6%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 250,
+        "dominance": 0.6756756756756757,
+        "percentage": "67.6%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 354,
+        "dominance": 0.9567567567567568,
+        "percentage": "95.7%"
+      },
+      "Expansion_Bull": {
+        "mode": "1",
+        "count": 194,
+        "dominance": 0.5243243243243243,
+        "percentage": "52.4%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 336,
+        "dominance": 0.9081081081081082,
+        "percentage": "90.8%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 359,
+        "dominance": 0.9702702702702702,
+        "percentage": "97.0%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 347,
+        "dominance": 0.9378378378378378,
+        "percentage": "93.8%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 313,
+        "dominance": 0.845945945945946,
+        "percentage": "84.6%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 349,
+        "dominance": 0.9432432432432433,
+        "percentage": "94.3%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 318,
+        "dominance": 0.8594594594594595,
+        "percentage": "85.9%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 355,
+        "dominance": 0.9594594594594594,
+        "percentage": "95.9%"
+      },
+      "Day_Of_Week": {
+        "mode": "2",
+        "count": 79,
+        "dominance": 0.21351351351351353,
+        "percentage": "21.4%"
+      },
+      "Month": {
+        "mode": "1",
+        "count": 41,
+        "dominance": 0.11081081081081082,
+        "percentage": "11.1%"
+      },
+      "Year": {
+        "mode": "2024",
+        "count": 154,
+        "dominance": 0.41621621621621624,
+        "percentage": "41.6%"
+      }
+    },
+    "color_suggestion": "#7f7f7f"
+  },
+  "8": {
+    "cluster_id": 8,
+    "sample_size": 113,
+    "description": "High Volatility Bullish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0073",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "83416.8230",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.8673",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8083",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.0000",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.4779",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.0000",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.8673",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.2001680530973453,
+        "std": 0.020211223051739228,
+        "min": 1.15677,
+        "max": 1.23904,
+        "median": 1.20437
+      },
+      "High": {
+        "mean": 1.2030318584070796,
+        "std": 0.02028393217675509,
+        "min": 1.15808,
+        "max": 1.24126,
+        "median": 1.2067
+      },
+      "Low": {
+        "mean": 1.1960015929203542,
+        "std": 0.019974230834751798,
+        "min": 1.15052,
+        "max": 1.23471,
+        "median": 1.19946
+      },
+      "Close": {
+        "mean": 1.1990699999999999,
+        "std": 0.0201393128784049,
+        "min": 1.15493,
+        "max": 1.23678,
+        "median": 1.20412
+      },
+      "Volume": {
+        "mean": 83416.82300884956,
+        "std": 29784.00988402948,
+        "min": 21400.0,
+        "max": 166905.0,
+        "median": 79900.0
+      },
+      "Predictions": {
+        "mean": 0.8672566371681416,
+        "std": 0.7849525096958899,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8083408315398861,
+        "std": 0.13965470491670764,
+        "min": 0.5034862451618781,
+        "max": 0.9970353427791964,
+        "median": 0.8266515720190414
+      },
+      "ATR": {
+        "mean": 0.007291942628386098,
+        "std": 0.0012248570836417784,
+        "min": 0.0043254671129026,
+        "max": 0.0106373365888519,
+        "median": 0.007395179833172
+      },
+      "AHMA": {
+        "mean": 1.2012759333479779,
+        "std": 0.01973368052752249,
+        "min": 1.159838501771524,
+        "max": 1.236394014725533,
+        "median": 1.2055190239327884
+      },
+      "Leavitt_Projection": {
+        "mean": 1.203044721468352,
+        "std": 0.019728515445137797,
+        "min": 1.1637217155618482,
+        "max": 1.2389840144348148,
+        "median": 1.2058295530140686
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.200725070426928,
+        "std": 0.020375288624348252,
+        "min": 1.158003641117808,
+        "max": 1.2391307604147042,
+        "median": 1.2022495234814805
+      },
+      "LC_Slope": {
+        "mean": -0.003569396945198003,
+        "std": 0.0022052426593455183,
+        "min": -0.0097043588374912,
+        "max": 0.0008139484204752,
+        "median": -0.0032115379817496
+      },
+      "LC_Intercept": {
+        "mean": 1.206079165844725,
+        "std": 0.019457059676875936,
+        "min": 1.1708959866236053,
+        "max": 1.241596965807364,
+        "median": 1.210700310496613
+      },
+      "LC_Acceleration": {
+        "mean": -0.000408215740255466,
+        "std": 0.0015924498501951583,
+        "min": -0.0043145739056111,
+        "max": 0.0041676725343611,
+        "median": -0.0005667686217469
+      },
+      "Convolution_Probability": {
+        "mean": 20.541266804374946,
+        "std": 19.02427639639354,
+        "min": -6.212118246290643,
+        "max": 126.21443447571232,
+        "median": 16.099906099446574
+      },
+      "Baseline_Bullish": {
+        "mean": 0.4247787610619469,
+        "std": 0.4965112165060407,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.4247787610619469,
+        "std": 0.4965112165060407,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.4424778761061947,
+        "std": 0.4988925789283044,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": -0.001073675683258091,
+        "std": 0.0013965962000580972,
+        "min": -0.0043145739056111,
+        "max": 0.0030427007438247,
+        "median": -0.0011325108183211
+      },
+      "LC_Slope_Shift": {
+        "mean": -0.0031611812049425203,
+        "std": 0.002137174482672293,
+        "min": -0.0097043588374912,
+        "max": 0.0020380460349871,
+        "median": -0.0028973434678918
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0016030357976647902,
+        "std": 0.0005285986032790916,
+        "min": 0.0006912708698714,
+        "max": 0.0025470478769028,
+        "median": 0.0015707955608757
+      },
+      "LC_Slope_STD": {
+        "mean": 0.002872522751585169,
+        "std": 0.0009164895730021884,
+        "min": 0.0008327153502888,
+        "max": 0.0053802776909729,
+        "median": 0.0030390926101948
+      },
+      "Threshold": {
+        "mean": 0.0003206071595329151,
+        "std": 0.0001057197206558161,
+        "min": 0.0001382541739742,
+        "max": 0.0005094095753805,
+        "median": 0.0003141591121751
+      },
+      "Confirm_Threshold": {
+        "mean": 0.0008617568254755132,
+        "std": 0.00027494687190065766,
+        "min": 0.0002498146050866,
+        "max": 0.0016140833072918,
+        "median": 0.0009117277830584
+      },
+      "Trend": {
+        "mean": -0.3805309734513274,
+        "std": 0.9288874304279715,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.12389380530973451,
+        "std": 0.3309278989995906,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": -0.6814159292035398,
+        "std": 0.48670698734424317,
+        "min": -1.0,
+        "max": 1.0,
+        "median": -1.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.061946902654867256,
+        "std": 0.24213285316964075,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.2042944673721259,
+        "std": 0.019706277225667833,
+        "min": 1.1665985381216728,
+        "max": 1.240473069436419,
+        "median": 1.2084458929161237
+      },
+      "LP_Prev": {
+        "mean": 1.2057638247733222,
+        "std": 0.019230210147113857,
+        "min": 1.170458854780485,
+        "max": 1.2394123564785238,
+        "median": 1.209971333418087
+      },
+      "LP_Slope": {
+        "mean": -0.0027191033049700957,
+        "std": 0.0017602065104360268,
+        "min": -0.0073399805767804,
+        "max": -6.831673049045861e-05,
+        "median": -0.0023030239592909
+      },
+      "Trend_Bull": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.4778761061946903,
+        "std": 0.5017352946941701,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.8672566371681416,
+        "std": 0.34080851291872993,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.017699115044247787,
+        "std": 0.13244276964543106,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.008849557522123894,
+        "std": 0.09407208683835974,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.09734513274336283,
+        "std": 0.29774754916562124,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.52212389380531,
+        "std": 2.216405331083674,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 5.415929203539823,
+        "std": 3.011067868585633,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 5.0
+      },
+      "Year": {
+        "mean": 2020.2300884955753,
+        "std": 1.1650325681953069,
+        "min": 2018.0,
+        "max": 2021.0,
+        "median": 2021.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "0",
+        "count": 43,
+        "dominance": 0.3805309734513274,
+        "percentage": "38.1%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 65,
+        "dominance": 0.5752212389380531,
+        "percentage": "57.5%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 113,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 65,
+        "dominance": 0.5752212389380531,
+        "percentage": "57.5%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Sell",
+        "count": 43,
+        "dominance": 0.3805309734513274,
+        "percentage": "38.1%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 66,
+        "dominance": 0.584070796460177,
+        "percentage": "58.4%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 63,
+        "dominance": 0.5575221238938053,
+        "percentage": "55.8%"
+      },
+      "Trend": {
+        "mode": "-1.0",
+        "count": 78,
+        "dominance": 0.6902654867256637,
+        "percentage": "69.0%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 99,
+        "dominance": 0.8761061946902655,
+        "percentage": "87.6%"
+      },
+      "Confirmed_Trend": {
+        "mode": "-1.0",
+        "count": 78,
+        "dominance": 0.6902654867256637,
+        "percentage": "69.0%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 106,
+        "dominance": 0.9380530973451328,
+        "percentage": "93.8%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 113,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Bearish",
+        "count": 67,
+        "dominance": 0.5929203539823009,
+        "percentage": "59.3%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 65,
+        "dominance": 0.5752212389380531,
+        "percentage": "57.5%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 69,
+        "dominance": 0.6106194690265486,
+        "percentage": "61.1%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 95,
+        "dominance": 0.8407079646017699,
+        "percentage": "84.1%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 102,
+        "dominance": 0.9026548672566371,
+        "percentage": "90.3%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 113,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 59,
+        "dominance": 0.5221238938053098,
+        "percentage": "52.2%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 113,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Expansion_Bear": {
+        "mode": "1",
+        "count": 98,
+        "dominance": 0.8672566371681416,
+        "percentage": "86.7%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 111,
+        "dominance": 0.9823008849557522,
+        "percentage": "98.2%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 113,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 112,
+        "dominance": 0.9911504424778761,
+        "percentage": "99.1%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 102,
+        "dominance": 0.9026548672566371,
+        "percentage": "90.3%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 113,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 102,
+        "dominance": 0.9026548672566371,
+        "percentage": "90.3%"
+      },
+      "Day_Of_Week": {
+        "mode": "6",
+        "count": 27,
+        "dominance": 0.23893805309734514,
+        "percentage": "23.9%"
+      },
+      "Month": {
+        "mode": "3",
+        "count": 19,
+        "dominance": 0.168141592920354,
+        "percentage": "16.8%"
+      },
+      "Year": {
+        "mode": "2021",
+        "count": 70,
+        "dominance": 0.6194690265486725,
+        "percentage": "61.9%"
+      }
+    },
+    "color_suggestion": "#bcbd22"
+  },
+  "9": {
+    "cluster_id": 9,
+    "sample_size": 202,
+    "description": "High Volatility Bullish Bearish with Bull Momentum High Volume",
+    "key_metrics": [
+      {
+        "feature": "ATR",
+        "value": "0.0081",
+        "type": "numeric"
+      },
+      {
+        "feature": "Volume",
+        "value": "124451.1634",
+        "type": "numeric"
+      },
+      {
+        "feature": "Predictions",
+        "value": "0.9307",
+        "type": "numeric"
+      },
+      {
+        "feature": "Confidence",
+        "value": "0.8139",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bull",
+        "value": "0.0347",
+        "type": "numeric"
+      },
+      {
+        "feature": "Trend_Bear",
+        "value": "0.0050",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bull",
+        "value": "0.0396",
+        "type": "numeric"
+      },
+      {
+        "feature": "Expansion_Bear",
+        "value": "0.4010",
+        "type": "numeric"
+      }
+    ],
+    "numeric_stats": {
+      "Open": {
+        "mean": 1.0716940099009902,
+        "std": 0.03268506490616623,
+        "min": 0.95936,
+        "max": 1.1422,
+        "median": 1.07878
+      },
+      "High": {
+        "mean": 1.0755425742574258,
+        "std": 0.03201963625305635,
+        "min": 0.9671,
+        "max": 1.14222,
+        "median": 1.0823200000000002
+      },
+      "Low": {
+        "mean": 1.0670099504950494,
+        "std": 0.03336819252127452,
+        "min": 0.9536,
+        "max": 1.13704,
+        "median": 1.075315
+      },
+      "Close": {
+        "mean": 1.0708736138613861,
+        "std": 0.032632323783815136,
+        "min": 0.95936,
+        "max": 1.13846,
+        "median": 1.07802
+      },
+      "Volume": {
+        "mean": 124451.16336633664,
+        "std": 65964.49452265889,
+        "min": 1.0,
+        "max": 386009.0,
+        "median": 105068.5
+      },
+      "Predictions": {
+        "mean": 0.9306930693069307,
+        "std": 0.8073964760289492,
+        "min": 0.0,
+        "max": 2.0,
+        "median": 1.0
+      },
+      "Confidence": {
+        "mean": 0.8139433617794478,
+        "std": 0.14316011811665266,
+        "min": 0.4921673409371276,
+        "max": 0.9984474903229792,
+        "median": 0.8360512815117516
+      },
+      "ATR": {
+        "mean": 0.008148297312482702,
+        "std": 0.0027755647253800537,
+        "min": 0.0040000332881542,
+        "max": 0.019184543806864,
+        "median": 0.0074529829994765505
+      },
+      "AHMA": {
+        "mean": 1.07098408338829,
+        "std": 0.03271177435656348,
+        "min": 0.963378562590134,
+        "max": 1.14194610716002,
+        "median": 1.0785293777335168
+      },
+      "Leavitt_Projection": {
+        "mean": 1.068563950963307,
+        "std": 0.03333291008723861,
+        "min": 0.9544208344758652,
+        "max": 1.1430208459888145,
+        "median": 1.0754751137611418
+      },
+      "Leavitt_Convolution": {
+        "mean": 1.0651372472389977,
+        "std": 0.034241944070721085,
+        "min": 0.9477850358586378,
+        "max": 1.1399392888616546,
+        "median": 1.0728126248705716
+      },
+      "LC_Slope": {
+        "mean": -0.0027485490142300116,
+        "std": 0.003582387655651188,
+        "min": -0.0182125652389952,
+        "max": 0.0093260145926954,
+        "median": -0.00200480867509815
+      },
+      "LC_Intercept": {
+        "mean": 1.0692600707603428,
+        "std": 0.03352077807537371,
+        "min": 0.9481828340493232,
+        "max": 1.143261006139549,
+        "median": 1.0749399560216397
+      },
+      "LC_Acceleration": {
+        "mean": 0.0009651574056916207,
+        "std": 0.001964458595826918,
+        "min": -0.0034199433930801,
+        "max": 0.0080561900134691,
+        "median": 0.0008744339609996999
+      },
+      "Convolution_Probability": {
+        "mean": -9.916496013467116,
+        "std": 15.63444930989873,
+        "min": -98.47148537848638,
+        "max": 9.932834487790412,
+        "median": -5.169500921613219
+      },
+      "Baseline_Bullish": {
+        "mean": 0.0049504950495049506,
+        "std": 0.07035975447302918,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Baseline_Bearish": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Baseline_Valid": {
+        "mean": 0.0049504950495049506,
+        "std": 0.07035975447302918,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "ML_Confirmed": {
+        "mean": 0.48514851485148514,
+        "std": 0.5010210745438627,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "LC_Acceleration_Shift": {
+        "mean": 0.0005142337099457246,
+        "std": 0.0018528242426729096,
+        "min": -0.0035560595671393,
+        "max": 0.0075040453743142,
+        "median": 0.0003856109901837
+      },
+      "LC_Slope_Shift": {
+        "mean": -0.0037137064199216398,
+        "std": 0.0032527798171797426,
+        "min": -0.0182125652389952,
+        "max": 0.0018090547610443,
+        "median": -0.0028083901654941
+      },
+      "LC_Acceleration_STD": {
+        "mean": 0.0016545706238872402,
+        "std": 0.0007751181540352368,
+        "min": 0.0003671012809552,
+        "max": 0.0046737099439129,
+        "median": 0.00150224762510795
+      },
+      "LC_Slope_STD": {
+        "mean": 0.002605531390196778,
+        "std": 0.001461490340102688,
+        "min": 0.0006365151944677,
+        "max": 0.0090731060305919,
+        "median": 0.00227598295739915
+      },
+      "Threshold": {
+        "mean": 0.0003309141247774106,
+        "std": 0.0001550236308070453,
+        "min": 7.342025619104647e-05,
+        "max": 0.0009347419887825,
+        "median": 0.00030044952502155
+      },
+      "Confirm_Threshold": {
+        "mean": 0.000781659417059,
+        "std": 0.0004384471020308039,
+        "min": 0.0001909545583403,
+        "max": 0.0027219318091775,
+        "median": 0.0006827948872197001
+      },
+      "Trend": {
+        "mean": 0.44554455445544555,
+        "std": 0.8974840180647462,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 1.0
+      },
+      "Trend_Within_Threshold": {
+        "mean": 0.11386138613861387,
+        "std": 0.3184320113693593,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend": {
+        "mean": -0.18316831683168316,
+        "std": 0.5825948656645075,
+        "min": -1.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mean": 0.15841584158415842,
+        "std": 0.3660376314103404,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "News_Conflict": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "LC_Prev": {
+        "mean": 1.0678857962532275,
+        "std": 0.033667717511617665,
+        "min": 0.948050234652428,
+        "max": 1.1421537670469175,
+        "median": 1.0746342915186182
+      },
+      "LP_Prev": {
+        "mean": 1.0716194197852857,
+        "std": 0.03279215722020922,
+        "min": 0.9578757765296728,
+        "max": 1.1456847409602184,
+        "median": 1.0778327386538038
+      },
+      "LP_Slope": {
+        "mean": -0.0030554688219788535,
+        "std": 0.002788374974858125,
+        "min": -0.0153913871465305,
+        "max": 0.003385847019194,
+        "median": -0.0023016297931567
+      },
+      "Trend_Bull": {
+        "mean": 0.034653465346534656,
+        "std": 0.18335493869854053,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Trend_Bear": {
+        "mean": 0.0049504950495049506,
+        "std": 0.07035975447302918,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bull": {
+        "mean": 0.039603960396039604,
+        "std": 0.1955114267611678,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Expansion_Bear": {
+        "mean": 0.400990099009901,
+        "std": 0.49131664906934147,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bull": {
+        "mean": 0.12376237623762376,
+        "std": 0.3301284281532301,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Momentum_Divergence_Bear": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bull": {
+        "mean": 0.039603960396039604,
+        "std": 0.19551142676116778,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Classic_Divergence_Bear": {
+        "mean": 0.054455445544554455,
+        "std": 0.22747795365278636,
+        "min": 0.0,
+        "max": 1.0,
+        "median": 0.0
+      },
+      "Day_Of_Week": {
+        "mean": 2.3465346534653464,
+        "std": 2.04397254201824,
+        "min": 0.0,
+        "max": 6.0,
+        "median": 2.0
+      },
+      "Month": {
+        "mean": 6.287128712871287,
+        "std": 3.3689735468640856,
+        "min": 1.0,
+        "max": 12.0,
+        "median": 6.0
+      },
+      "Year": {
+        "mean": 2022.7029702970297,
+        "std": 1.3643984657139927,
+        "min": 2019.0,
+        "max": 2025.0,
+        "median": 2023.0
+      }
+    },
+    "categorical_modes": {
+      "Predictions": {
+        "mode": "0",
+        "count": 73,
+        "dominance": 0.3613861386138614,
+        "percentage": "36.1%"
+      },
+      "Baseline_Bullish": {
+        "mode": "0",
+        "count": 201,
+        "dominance": 0.995049504950495,
+        "percentage": "99.5%"
+      },
+      "Baseline_Bearish": {
+        "mode": "0",
+        "count": 202,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Baseline_Valid": {
+        "mode": "0",
+        "count": 201,
+        "dominance": 0.995049504950495,
+        "percentage": "99.5%"
+      },
+      "ML_Trade_Direction": {
+        "mode": "Sell",
+        "count": 73,
+        "dominance": 0.3613861386138614,
+        "percentage": "36.1%"
+      },
+      "ML_Signal_Quality": {
+        "mode": "Strong",
+        "count": 122,
+        "dominance": 0.6039603960396039,
+        "percentage": "60.4%"
+      },
+      "ML_Confirmed": {
+        "mode": "0",
+        "count": 104,
+        "dominance": 0.5148514851485149,
+        "percentage": "51.5%"
+      },
+      "Trend": {
+        "mode": "1.0",
+        "count": 146,
+        "dominance": 0.7227722772277227,
+        "percentage": "72.3%"
+      },
+      "Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 179,
+        "dominance": 0.8861386138613861,
+        "percentage": "88.6%"
+      },
+      "Confirmed_Trend": {
+        "mode": "0.0",
+        "count": 127,
+        "dominance": 0.6287128712871287,
+        "percentage": "62.9%"
+      },
+      "Confirmed_Trend_Within_Threshold": {
+        "mode": "0",
+        "count": 170,
+        "dominance": 0.8415841584158416,
+        "percentage": "84.2%"
+      },
+      "News_Conflict": {
+        "mode": "0",
+        "count": 202,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Prevailing_Trend": {
+        "mode": "Flat",
+        "count": 134,
+        "dominance": 0.6633663366336634,
+        "percentage": "66.3%"
+      },
+      "Baseline_Aligned": {
+        "mode": "Flat",
+        "count": 201,
+        "dominance": 0.995049504950495,
+        "percentage": "99.5%"
+      },
+      "Trend_Agreement": {
+        "mode": "Flat",
+        "count": 201,
+        "dominance": 0.995049504950495,
+        "percentage": "99.5%"
+      },
+      "Entry_Trigger": {
+        "mode": "Flat",
+        "count": 202,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Entry_Confirmed": {
+        "mode": "Flat",
+        "count": 202,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Trend_Bull": {
+        "mode": "0",
+        "count": 195,
+        "dominance": 0.9653465346534653,
+        "percentage": "96.5%"
+      },
+      "Trend_Bear": {
+        "mode": "0",
+        "count": 201,
+        "dominance": 0.995049504950495,
+        "percentage": "99.5%"
+      },
+      "Expansion_Bull": {
+        "mode": "0",
+        "count": 194,
+        "dominance": 0.9603960396039604,
+        "percentage": "96.0%"
+      },
+      "Expansion_Bear": {
+        "mode": "0",
+        "count": 121,
+        "dominance": 0.599009900990099,
+        "percentage": "59.9%"
+      },
+      "Momentum_Divergence_Bull": {
+        "mode": "0",
+        "count": 177,
+        "dominance": 0.8762376237623762,
+        "percentage": "87.6%"
+      },
+      "Momentum_Divergence_Bear": {
+        "mode": "0",
+        "count": 202,
+        "dominance": 1.0,
+        "percentage": "100.0%"
+      },
+      "Classic_Divergence_Bull": {
+        "mode": "0",
+        "count": 194,
+        "dominance": 0.9603960396039604,
+        "percentage": "96.0%"
+      },
+      "Classic_Divergence_Bear": {
+        "mode": "0",
+        "count": 191,
+        "dominance": 0.9455445544554455,
+        "percentage": "94.6%"
+      },
+      "RHD_Bull": {
+        "mode": "Strong",
+        "count": 200,
+        "dominance": 0.9900990099009901,
+        "percentage": "99.0%"
+      },
+      "RHD_Bear": {
+        "mode": "Strong",
+        "count": 191,
+        "dominance": 0.9455445544554455,
+        "percentage": "94.6%"
+      },
+      "Day_Of_Week": {
+        "mode": "0",
+        "count": 43,
+        "dominance": 0.21287128712871287,
+        "percentage": "21.3%"
+      },
+      "Month": {
+        "mode": "2",
+        "count": 23,
+        "dominance": 0.11386138613861387,
+        "percentage": "11.4%"
+      },
+      "Year": {
+        "mode": "2022",
+        "count": 59,
+        "dominance": 0.29207920792079206,
+        "percentage": "29.2%"
+      }
+    },
+    "color_suggestion": "#17becf"
+  }
+}

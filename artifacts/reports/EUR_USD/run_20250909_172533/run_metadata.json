@@ -1,0 +1,77 @@
+{
+  "run_id": "run_20250909_172533",
+  "instrument": "EUR_USD",
+  "timestamp": "2025-09-09T17:25:33.874426",
+  "versioning": {
+    "strategy": "timestamp",
+    "enabled": true
+  },
+  "config": {
+    "debug": true,
+    "signal_input_path": "./examples/EUR_USD_processed_signals.csv",
+    "include_columns": "*",
+    "exclude_columns": [
+      "Date",
+      "Hour",
+      "SL_Pips",
+      "TP1_Pips",
+      "TP2_Pips",
+      "SL_Ticks",
+      "TP1_Ticks",
+      "TP2_Ticks",
+      "Stop_Loss_Price",
+      "Take_Profit_1_Price",
+      "Take_Profit_2_Price"
+    ],
+    "deterministic": true,
+    "random_seed": 42,
+    "output_name": "EUR_USD_embeddings.npy",
+    "report_format": [
+      "matplotlib",
+      "plotly"
+    ],
+    "report_palette": "tab10",
+    "instrument": "EUR_USD",
+    "window_size": 30,
+    "stride": 1,
+    "positional_encoding": {
+      "type": "sinusoidal",
+      "dim": 64
+    },
+    "clustering": {
+      "n_clusters": 10
+    },
+    "versioning": {
+      "run_id": "run_20250909_172533",
+      "enabled": true,
+      "strategy": "timestamp"
+    },
+    "embedding_path": "C:\\cursor\\cursor-regimetry\\artifacts\\embeddings\\EUR_USD\\run_20250909_172533\\ws30\\sinusoidal64_default\\embedding.npy",
+    "report_dir": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533",
+    "cluster_output_path": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533\\cluster_assignments.csv",
+    "regime_data_path": "C:\\cursor\\cursor-regimetry\\artifacts\\data\\processed\\regime_input.csv",
+    "output_dir": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533",
+    "baseline_metadata_dir": "C:\\cursor\\cursor-regimetry\\artifacts\\baseline_metadata\\EUR_USD\\ws30\\sinusoidal64\\default\\nc10"
+  },
+  "artifacts": [
+    "C:\\cursor\\cursor-regimetry\\artifacts\\embeddings\\EUR_USD\\run_20250909_172533\\ws30\\sinusoidal64_default\\embedding.npy",
+    "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533\\cluster_assignments.csv",
+    "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533"
+  ],
+  "directories": {
+    "run_dir": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533",
+    "reports": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\run_20250909_172533",
+    "embeddings": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\embeddings",
+    "logs": "C:\\cursor\\cursor-regimetry\\artifacts\\reports\\EUR_USD\\logs"
+  },
+  "git": {
+    "commit_hash": "d4ee6884d5085deeb91c6181584a81047578c707",
+    "branch": "main",
+    "commit_message": "feat: setup private experimental repo with improved ignore files and venv guide"
+  },
+  "system": {
+    "python_version": "3.11.0",
+    "platform": "win32",
+    "working_directory": "C:\\cursor\\cursor-regimetry"
+  }
+}

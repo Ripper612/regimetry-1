@@ -1,0 +1,20 @@
+{
+  "0": {
+    "stickiness": 1.0,
+    "entropy": 0.004,
+    "volatile": false,
+    "note": "\u2705 Trend-friendly, hold longer"
+  },
+  "1": {
+    "stickiness": 0.0,
+    "entropy": NaN,
+    "volatile": false,
+    "note": "\u26a0\ufe0f Transitional, exit fast"
+  },
+  "2": {
+    "stickiness": 0.999,
+    "entropy": 0.008,
+    "volatile": false,
+    "note": "\u2705 Trend-friendly, hold longer"
+  }
+}

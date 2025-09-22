@@ -1,0 +1,62 @@
+{
+  "0": {
+    "stickiness": 0.733,
+    "entropy": 1.017,
+    "volatile": true,
+    "note": "\u26a0\ufe0f Transitional, exit fast"
+  },
+  "1": {
+    "stickiness": 0.931,
+    "entropy": 0.299,
+    "volatile": false,
+    "note": "\u2705 Trend-friendly, hold longer"
+  },
+  "2": {
+    "stickiness": 0.817,
+    "entropy": 0.725,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  },
+  "3": {
+    "stickiness": 0.757,
+    "entropy": 0.848,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  },
+  "4": {
+    "stickiness": 0.752,
+    "entropy": 0.86,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  },
+  "5": {
+    "stickiness": 0.889,
+    "entropy": 0.454,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  },
+  "6": {
+    "stickiness": 0.748,
+    "entropy": 0.785,
+    "volatile": true,
+    "note": "\u26a0\ufe0f Transitional, exit fast"
+  },
+  "7": {
+    "stickiness": 0.808,
+    "entropy": 0.74,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  },
+  "8": {
+    "stickiness": 0.77,
+    "entropy": 0.762,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  },
+  "9": {
+    "stickiness": 0.772,
+    "entropy": 0.73,
+    "volatile": true,
+    "note": "\ud83d\udfe1 Moderate regime, tighten stop"
+  }
+}

@@ -1,0 +1,11 @@
+Cluster,Role,Volatility,Stickiness,Action
+C0,High-Risk / Choppy,High,0.733,❌ Avoid entries
+C1,Trend Holder,Low,0.931,📈 Hold / Extend TP
+C2,High-Risk / Choppy,High,0.817,❌ Avoid entries
+C3,High-Risk / Choppy,High,0.757,❌ Avoid entries
+C4,High-Risk / Choppy,High,0.752,❌ Avoid entries
+C5,Moderate Regime,High,0.889,🚨 Tighten Stop / Quick TP
+C6,High-Risk / Choppy,High,0.748,❌ Avoid entries
+C7,High-Risk / Choppy,High,0.808,❌ Avoid entries
+C8,High-Risk / Choppy,High,0.77,❌ Avoid entries
+C9,High-Risk / Choppy,High,0.772,❌ Avoid entries

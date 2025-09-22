@@ -1,0 +1,4 @@
+Cluster,Role,Volatility,Stickiness,Action
+C0,Trend Holder,Low,1.0,📈 Hold / Extend TP
+C1,Moderate Regime,Low,0.0,🚨 Tighten Stop / Quick TP
+C2,Trend Holder,Low,0.999,📈 Hold / Extend TP

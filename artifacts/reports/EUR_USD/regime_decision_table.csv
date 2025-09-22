@@ -1,0 +1,11 @@
+,Stickiness,Most_Likely_Next,Next_Prob,Transition_Entropy,Volatile?,Strategy_Note
+Cluster 0,0.733,Cluster 9,0.092,1.017,Yes,"⚠️ Transitional, exit fast"
+Cluster 1,0.931,Cluster 0,0.034,0.299,No,"✅ Trend-friendly, hold longer"
+Cluster 2,0.817,Cluster 0,0.091,0.725,Yes,"🟡 Moderate regime, tighten stop"
+Cluster 3,0.757,Cluster 4,0.149,0.848,Yes,"🟡 Moderate regime, tighten stop"
+Cluster 4,0.752,Cluster 0,0.108,0.86,Yes,"🟡 Moderate regime, tighten stop"
+Cluster 5,0.889,Cluster 0,0.067,0.454,Yes,"🟡 Moderate regime, tighten stop"
+Cluster 6,0.748,Cluster 3,0.175,0.785,Yes,"⚠️ Transitional, exit fast"
+Cluster 7,0.808,Cluster 0,0.114,0.74,Yes,"🟡 Moderate regime, tighten stop"
+Cluster 8,0.77,Cluster 6,0.15,0.762,Yes,"🟡 Moderate regime, tighten stop"
+Cluster 9,0.772,Cluster 7,0.163,0.73,Yes,"🟡 Moderate regime, tighten stop"
